@@ -1,0 +1,361 @@
+.canvas {
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-card);
+  background-color: var(--raised-surface);
+}
+
+.heading {
+  margin-block-end: var(--space-4);
+}
+
+.heading h2 {
+  margin: 0;
+  color: var(--ink-primary);
+  font-size: var(--text-lg);
+  line-height: 1.2;
+}
+
+.eyebrow {
+  margin: 0 0 var(--space-1);
+  color: var(--amp-amber-strong);
+  font-size: var(--text-xs);
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.preview {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  min-width: 0;
+  min-block-size: 22rem;
+  margin: 0;
+  padding: var(--space-16) var(--space-6) var(--space-6);
+  border: 1px dashed var(--edge-emphasis);
+  border-radius: var(--radius-card);
+  background-color: var(--bench-surface);
+  text-align: center;
+}
+
+.empty,
+.previewStack {
+  width: 100%;
+}
+
+.empty {
+  display: grid;
+  place-items: center;
+  min-block-size: 16rem;
+}
+
+.empty p,
+.muted {
+  color: var(--ink-secondary);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+}
+
+.empty p {
+  max-width: 32rem;
+  margin: 0;
+}
+
+.placeholder {
+  display: grid;
+  place-items: center;
+  inline-size: var(--space-12);
+  block-size: var(--space-12);
+  margin-block-end: var(--space-3);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-pill);
+  color: var(--amp-amber-strong);
+  background-color: var(--control-inset);
+  font-size: var(--text-display);
+}
+
+.previewStack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  min-inline-size: 0;
+  min-block-size: 0;
+  block-size: clamp(15rem, 38dvh, 28rem);
+  gap: var(--space-3);
+}
+
+.previewStack[data-has-detail="true"] {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 45%);
+  gap: var(--space-2);
+}
+
+.detail {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-1);
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: 12rem;
+  padding: var(--space-2);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-control);
+  background: var(--bench-surface);
+}
+
+.detailLabel {
+  color: var(--ink-secondary);
+  font-size: var(--text-xs);
+  line-height: 1.25;
+}
+
+.detailImage {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  max-block-size: 8rem;
+  object-fit: contain;
+}
+
+.previewSvg {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 0;
+  max-inline-size: 100%;
+  max-block-size: 100%;
+  margin-inline: auto;
+  overflow: visible;
+  color: var(--edge-emphasis);
+  transition: opacity var(--motion-standard) var(--ease-out-cubic),
+    transform var(--motion-standard) var(--ease-out-cubic);
+}
+
+.previewSvg,
+.previewSvg * {
+  pointer-events: none;
+}
+
+.guide,
+.technicalGuide,
+.assetLayer {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity var(--motion-standard) var(--ease-out-cubic),
+    transform var(--motion-standard) var(--ease-out-cubic);
+}
+
+.guide {
+  opacity: 0.82;
+}
+
+.guideShape {
+  fill: color-mix(in srgb, var(--edge-soft) 60%, transparent);
+  stroke: currentColor;
+  stroke-width: 0.35;
+  vector-effect: non-scaling-stroke;
+}
+
+.guideDetail {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 0.25;
+  vector-effect: non-scaling-stroke;
+}
+
+.layerStack {
+  isolation: isolate;
+}
+
+.assetLayer {
+  opacity: 1;
+}
+
+.bodyLayer {
+  transform-origin: center;
+}
+
+.technicalGuide {
+  opacity: 0;
+  transform: translateY(0.35rem);
+}
+
+.previewSvg[data-mode="technical"] .technicalGuide {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.technicalTrace {
+  fill: none;
+  stroke: var(--amp-amber-strong);
+  stroke-width: 0.35;
+  stroke-dasharray: 1.25 0.8;
+  vector-effect: non-scaling-stroke;
+}
+
+.technicalNode {
+  fill: var(--amp-amber-strong);
+  stroke: var(--raised-surface);
+  stroke-width: 0.2;
+  vector-effect: non-scaling-stroke;
+}
+
+.stateMarker path {
+  fill: none;
+  stroke: var(--danger);
+  stroke-width: 0.4;
+  vector-effect: non-scaling-stroke;
+}
+
+.caption {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.assetWarning {
+  margin: var(--space-2) 0 0;
+  color: var(--warning);
+  font-size: var(--text-xs);
+  line-height: 1.3;
+}
+
+.muted {
+  margin: var(--space-3) 0 0;
+}
+
+@media (min-width: 40rem) {
+  .canvas {
+    padding: var(--space-6);
+  }
+
+  .preview {
+    padding-inline: var(--space-8);
+  }
+}
+
+@media (max-width: 79.99rem) {
+  .canvas {
+    padding: var(--space-4);
+  }
+
+  .heading {
+    margin-block-end: var(--space-3);
+  }
+
+  .preview {
+    block-size: auto;
+    min-block-size: clamp(15rem, 38dvh, 22rem);
+    padding: var(--space-12) var(--space-3) var(--space-3);
+  }
+
+  .empty {
+    min-block-size: 0;
+  }
+
+  .previewStack {
+    block-size: clamp(15rem, 38dvh, 22rem);
+    min-block-size: 0;
+  }
+
+}
+
+@media (max-width: 39.99rem) {
+  .canvas {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-2);
+  }
+
+  .heading {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: var(--space-2) var(--space-3);
+    margin-block-end: var(--space-2);
+  }
+
+  .headingCopy {
+    flex: 1 1 11rem;
+    min-inline-size: 0;
+  }
+
+  .heading h2 {
+    font-size: var(--text-md);
+  }
+
+  .preview {
+    flex: 1 0 auto;
+    padding: var(--space-2);
+  }
+}
+
+@media (min-width: 80rem) and (min-height: 37rem) {
+  .canvas {
+    display: flex;
+    flex-direction: column;
+    block-size: 100%;
+    min-block-size: 0;
+    padding: var(--space-3);
+  }
+
+  .heading {
+    flex: 0 0 auto;
+    margin-block-end: var(--space-2);
+  }
+
+  .preview {
+    flex: 1 1 auto;
+    min-block-size: 0;
+    padding: var(--space-12) var(--space-3) var(--space-2);
+  }
+
+  .previewStack {
+    place-items: center;
+    block-size: 100%;
+    min-block-size: 0;
+  }
+
+  .preview {
+    padding: var(--space-3);
+  }
+
+  .assetWarning {
+    flex: 0 0 auto;
+  }
+
+  [data-customizer-page][data-content-flow-fallback="true"] .canvas {
+    block-size: auto;
+  }
+
+  [data-customizer-page][data-content-flow-fallback="true"] .canvas .preview {
+    flex: 0 0 auto;
+    min-block-size: clamp(15rem, 38dvh, 28rem);
+  }
+
+  [data-customizer-page][data-content-flow-fallback="true"] .canvas .previewStack {
+    block-size: clamp(15rem, 38dvh, 28rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .previewSvg,
+  .guide,
+  .technicalGuide,
+  .assetLayer {
+    transition: none;
+    transform: none;
+  }
+}

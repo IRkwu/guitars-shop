@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Pareja Strat: single coil SSL en mástil y P90 SP90 en puente</title>
+  <g stroke="#202020" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round">
+    <g data-pickup-position="neck" data-pickup-model="ssl-strat">
+      <rect x="89.18" y="143.45" width="9.64" height="2.46" rx="1.03"/>
+      <g stroke-width=".22"><circle cx="90.63" cy="144.68" r=".26"/><circle cx="91.978" cy="144.68" r=".26"/><circle cx="93.326" cy="144.68" r=".26"/><circle cx="94.674" cy="144.68" r=".26"/><circle cx="96.022" cy="144.68" r=".26"/><circle cx="97.37" cy="144.68" r=".26"/></g>
+      <circle cx="88.55" cy="144.68" r=".28"/><circle cx="99.45" cy="144.68" r=".28"/>
+    </g>
+    <g data-pickup-position="bridge" data-pickup-model="sp90-p90">
+      <rect x="88.17" y="150.08" width="11.66" height="4.52" rx=".57"/>
+      <g stroke-width=".22"><circle cx="90.62" cy="152.34" r=".29"/><circle cx="91.972" cy="152.34" r=".29"/><circle cx="93.324" cy="152.34" r=".29"/><circle cx="94.676" cy="152.34" r=".29"/><circle cx="96.028" cy="152.34" r=".29"/><circle cx="97.38" cy="152.34" r=".29"/><circle cx="91.32" cy="153.02" r=".28"/><circle cx="96.68" cy="153.02" r=".28"/></g>
+    </g>
+  </g>
+</svg>

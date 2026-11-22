@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Warmoth GN-W Modern Tiltback 3+3</title>
+  <view id="thumbnail" viewBox="82 43 24 58"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92.05 68 L91.5 141 Q94 141.8 96.5 141 L95.95 68 M92.05 68 H95.95"/>
+    <path d="M92.05 68 Q91 65.3 89.7 63 L88.8 48.5 Q89 46.6 91.1 45.8 L95.4 44.5 Q97.6 44.7 98.5 47 L99.1 60.9 Q98.9 64.8 95.95 68"/>
+    <g stroke-width="0.22">
+      <path d="M92.65 80.24 l.25 -.62 h2.13 l.25 .62 Z"/>
+      <path d="M92.65 88.83 l.25 -.62 h2.13 l.25 .62 Z"/>
+      <path d="M92.65 96.49 l.25 -.62 h2.13 l.25 .62 Z"/>
+      <path d="M92.65 103.31 l.25 -.62 h2.13 l.25 .62 Z"/>
+      <path d="M92.65 112.17 l.25 -.62 h2.13 l.25 .62 Z"/>
+      <path d="M92.65 119.62 l.25 -.62 h2.13 l.25 .62 Z"/>
+      <path d="M92.65 123.91 l.25 -.62 h2.13 l.25 .62 Z"/>
+      <path d="M92.65 127.74 l.25 -.62 h2.13 l.25 .62 Z"/>
+      <path d="M92.65 131.15 l.25 -.62 h2.13 l.25 .62 Z"/>
+    </g>
+  </g>
+</svg>

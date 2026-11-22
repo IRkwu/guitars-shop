@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Circuito Tele de dos pastillas con selector de tres posiciones</title>
+  <g stroke="#202020" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 94 145 C 97.4 147.3 98.4 151.6 100.7 155.2 M 94 152.4 C 97 153 99.1 154.4 100.7 155.2 M 100.7 155.2 C 102.4 158.4 101.4 162.6 100.4 166.3"/>
+    <g data-switch="tele-three-way"><rect x="100.35" y="154.65" width="2.3" height="1.1" rx=".23"/><line x1="101.5" y1="154.15" x2="101.5" y2="156.25"/><line x1="100.65" y1="154.91" x2="100.65" y2="155.45"/><line x1="101.5" y1="154.91" x2="101.5" y2="155.45"/><line x1="102.35" y1="154.91" x2="102.35" y2="155.45"/></g>
+    <path d="M 100 155.4 C 98.6 153.4 96.2 152 94 151.1" stroke-width=".22"/>
+  </g>
+</svg>

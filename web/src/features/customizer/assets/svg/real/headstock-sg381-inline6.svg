@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Clavijero Strat con seis clavijas Gotoh SG381 en línea</title>
+  <g stroke="#202020" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" data-tuner-layout="inline6">
+    <path d="M 92 68 L 90.9 64.4 Q 90.5 63 90.5 61.4 L 90.2 49 C 90.1 46.7 91.6 45.3 94 45.3 C 96.4 45.3 97.9 46.7 97.8 49 L 97.5 61.4 Q 97.5 63 97.1 64.4 L 96 68 Z"/>
+    <path d="M 91.6 46.4 Q 94 47.8 96.4 46.4" stroke-width=".22"/>
+    <g data-string="1"><rect x="98.05" y="47.85" width=".92" height="1.05" rx=".2"/><circle cx="97.76" cy="48.38" r=".32"/><line x1="98.08" y1="48.38" x2="99.02" y2="48.38"/><ellipse cx="99.6" cy="48.38" rx=".52" ry=".36"/></g>
+    <g data-string="2"><rect x="98.05" y="50.25" width=".92" height="1.05" rx=".2"/><circle cx="97.76" cy="50.78" r=".32"/><line x1="98.08" y1="50.78" x2="99.02" y2="50.78"/><ellipse cx="99.6" cy="50.78" rx=".52" ry=".36"/></g>
+    <g data-string="3"><rect x="98.05" y="52.65" width=".92" height="1.05" rx=".2"/><circle cx="97.76" cy="53.18" r=".32"/><line x1="98.08" y1="53.18" x2="99.02" y2="53.18"/><ellipse cx="99.6" cy="53.18" rx=".52" ry=".36"/></g>
+    <g data-string="4"><rect x="98.05" y="55.05" width=".92" height="1.05" rx=".2"/><circle cx="97.76" cy="55.58" r=".32"/><line x1="98.08" y1="55.58" x2="99.02" y2="55.58"/><ellipse cx="99.6" cy="55.58" rx=".52" ry=".36"/></g>
+    <g data-string="5"><rect x="98.05" y="57.45" width=".92" height="1.05" rx=".2"/><circle cx="97.76" cy="57.98" r=".32"/><line x1="98.08" y1="57.98" x2="99.02" y2="57.98"/><ellipse cx="99.6" cy="57.98" rx=".52" ry=".36"/></g>
+    <g data-string="6"><rect x="98.05" y="59.85" width=".92" height="1.05" rx=".2"/><circle cx="97.76" cy="60.38" r=".32"/><line x1="98.08" y1="60.38" x2="99.02" y2="60.38"/><ellipse cx="99.6" cy="60.38" rx=".52" ry=".36"/></g>
+  </g>
+</svg>

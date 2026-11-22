@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">SHR-1n + STL-1</title>
+  <view id="thumbnail" viewBox="87 141.8 14 15.4"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <g data-pickup-position="neck" data-pickup-model="rails">
+      <rect x="89.18" y="143.45" width="9.64" height="2.46" rx="1.03"/>
+      <circle cx="88.55" cy="144.68" r="0.28"/>
+      <circle cx="99.45" cy="144.68" r="0.28"/>
+      <rect x="90.23" y="144.06" width="7.54" height="0.31" rx="0.13"/>
+      <rect x="90.23" y="144.94" width="7.54" height="0.31" rx="0.13"/>
+    </g>
+    <g transform="rotate(-11 94 153.18)" data-pickup-position="bridge" data-pickup-model="stl-1">
+      <path d="M88.6 152.24 Q88.6 151.34 89.55 151.34 H91.08 L91.55 150.61 H93.04 L93.45 151.34 H98.35 Q99.35 151.34 99.35 152.2 V154.1 Q99.35 155 98.35 155 H97.9 L97.55 155.66 H96.2 L95.81 155 H91.16 L90.79 155.66 H89.56 L89.16 155 Q88.6 154.82 88.6 154.1 Z"/>
+      <rect x="89.45" y="151.86" width="9.08" height="2.65" rx="0.67"/>
+      <circle cx="90.66" cy="153.18" r="0.23"/>
+      <circle cx="91.99" cy="153.18" r="0.23"/>
+      <circle cx="93.32" cy="153.18" r="0.23"/>
+      <circle cx="94.65" cy="153.18" r="0.23"/>
+      <circle cx="95.98" cy="153.18" r="0.23"/>
+      <circle cx="97.31" cy="153.18" r="0.23"/>
+      <circle cx="92.3" cy="151.01" r="0.19"/>
+      <circle cx="90.16" cy="155.22" r="0.19"/>
+      <circle cx="96.88" cy="155.22" r="0.19"/>
+    </g>
+  </g>
+</svg>

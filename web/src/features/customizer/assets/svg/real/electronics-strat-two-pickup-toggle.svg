@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Circuito Strat de dos pastillas con selector toggle de tres posiciones</title>
+  <g stroke="#202020" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 94 145 C 97.3 146.2 98.7 149.4 100.3 153.2 M 94 152.4 C 97 152.7 98.6 153.7 100.3 154.8 M 100.3 153.2 C 102 157.2 101.5 162.1 100.4 166.3"/>
+    <g data-switch="two-pickup-three-way-toggle"><circle cx="101.25" cy="154" r=".82"/><circle cx="101.25" cy="154" r=".34" stroke-width=".22"/><path d="M 101.25 154 L 102.02 152.9"/></g>
+    <path d="M 99.9 153.7 L 100.8 153.7 M 100.3 154.2 L 101.2 154.2" stroke-width=".22"/>
+  </g>
+</svg>

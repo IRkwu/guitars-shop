@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Gotoh SG381-05 cromo, 3+3</title>
+  <view id="thumbnail" viewBox="85 46 18 18"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(90.45 49.5) scale(-1 1)" stroke-width="0.17">
+      <rect x="-0.63" y="-0.77" width="1.32" height="1.54" rx="0.25"/>
+      <path d="M.2 .73 .87 1.39 .51 1.64 -.14 1"/>
+      <circle cx="0.51" cy="1.38" r="0.14"/>
+    </g>
+    <circle cx="90.45" cy="49.5" r="0.45"/>
+    <circle cx="90.45" cy="49.5" r="0.16"/>
+    <line x1="89.97" y1="49.5" x2="89.04" y2="49.5" stroke-width="0.23"/>
+    <rect x="87.91" y="49.09" width="1.12" height="0.82" rx="0.24"/>
+    <g transform="translate(90.45 54.3) scale(-1 1)" stroke-width="0.17">
+      <rect x="-0.63" y="-0.77" width="1.32" height="1.54" rx="0.25"/>
+      <path d="M.2 .73 .87 1.39 .51 1.64 -.14 1"/>
+      <circle cx="0.51" cy="1.38" r="0.14"/>
+    </g>
+    <circle cx="90.45" cy="54.3" r="0.45"/>
+    <circle cx="90.45" cy="54.3" r="0.16"/>
+    <line x1="89.97" y1="54.3" x2="89.04" y2="54.3" stroke-width="0.23"/>
+    <rect x="87.91" y="53.89" width="1.12" height="0.82" rx="0.24"/>
+    <g transform="translate(90.45 59.1) scale(-1 1)" stroke-width="0.17">
+      <rect x="-0.63" y="-0.77" width="1.32" height="1.54" rx="0.25"/>
+      <path d="M.2 .73 .87 1.39 .51 1.64 -.14 1"/>
+      <circle cx="0.51" cy="1.38" r="0.14"/>
+    </g>
+    <circle cx="90.45" cy="59.1" r="0.45"/>
+    <circle cx="90.45" cy="59.1" r="0.16"/>
+    <line x1="89.97" y1="59.1" x2="89.04" y2="59.1" stroke-width="0.23"/>
+    <rect x="87.91" y="58.69" width="1.12" height="0.82" rx="0.24"/>
+    <g transform="translate(97.7 49.5) scale(1 1)" stroke-width="0.17">
+      <rect x="-0.63" y="-0.77" width="1.32" height="1.54" rx="0.25"/>
+      <path d="M.2 .73 .87 1.39 .51 1.64 -.14 1"/>
+      <circle cx="0.51" cy="1.38" r="0.14"/>
+    </g>
+    <circle cx="97.7" cy="49.5" r="0.45"/>
+    <circle cx="97.7" cy="49.5" r="0.16"/>
+    <line x1="98.18" y1="49.5" x2="99.11" y2="49.5" stroke-width="0.23"/>
+    <rect x="99.12" y="49.09" width="1.12" height="0.82" rx="0.24"/>
+    <g transform="translate(97.7 54.3) scale(1 1)" stroke-width="0.17">
+      <rect x="-0.63" y="-0.77" width="1.32" height="1.54" rx="0.25"/>
+      <path d="M.2 .73 .87 1.39 .51 1.64 -.14 1"/>
+      <circle cx="0.51" cy="1.38" r="0.14"/>
+    </g>
+    <circle cx="97.7" cy="54.3" r="0.45"/>
+    <circle cx="97.7" cy="54.3" r="0.16"/>
+    <line x1="98.18" y1="54.3" x2="99.11" y2="54.3" stroke-width="0.23"/>
+    <rect x="99.12" y="53.89" width="1.12" height="0.82" rx="0.24"/>
+    <g transform="translate(97.7 59.1) scale(1 1)" stroke-width="0.17">
+      <rect x="-0.63" y="-0.77" width="1.32" height="1.54" rx="0.25"/>
+      <path d="M.2 .73 .87 1.39 .51 1.64 -.14 1"/>
+      <circle cx="0.51" cy="1.38" r="0.14"/>
+    </g>
+    <circle cx="97.7" cy="59.1" r="0.45"/>
+    <circle cx="97.7" cy="59.1" r="0.16"/>
+    <line x1="98.18" y1="59.1" x2="99.11" y2="59.1" stroke-width="0.23"/>
+    <rect x="99.12" y="58.69" width="1.12" height="0.82" rx="0.24"/>
+  </g>
+</svg>

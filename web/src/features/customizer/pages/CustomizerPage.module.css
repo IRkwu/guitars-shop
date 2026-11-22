@@ -1,0 +1,560 @@
+.page {
+  --customizer-workbench-gap: var(--space-4);
+  --customizer-mobile-preview-min: 14rem;
+  --customizer-config-min-inline: 19rem;
+  --customizer-checkout-min-inline: 18rem;
+  --customizer-stage-rail-width: 6rem;
+  --customizer-option-card-min: 6.75rem;
+  --customizer-option-card-max: 9rem;
+  --customizer-option-card-phone-min: 6.5rem;
+  --customizer-option-card-phone-max: 7.75rem;
+  min-block-size: 100dvh;
+  background-color: var(--canvas);
+  color: var(--ink-primary);
+}
+
+.main {
+  width: 100%;
+  min-width: 0;
+  margin-inline: auto;
+  padding-block: var(--space-6) calc(var(--space-8) + env(safe-area-inset-bottom));
+  padding-inline-start: max(
+    env(safe-area-inset-left),
+    clamp(var(--space-4), 1.5vw, var(--space-8))
+  );
+  padding-inline-end: max(
+    env(safe-area-inset-right),
+    clamp(var(--space-4), 1.5vw, var(--space-8))
+  );
+}
+
+.main :global(button),
+.main :global(input),
+.main :global(summary),
+.main :global([tabindex]) {
+  scroll-margin-block-end: var(--space-4);
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-block-end: var(--space-6);
+}
+
+.titleBlock {
+  min-width: 0;
+}
+
+.intro h1 {
+  margin: 0;
+  color: var(--ink-primary);
+  font-size: clamp(var(--text-display), 5vw, 3rem);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+.draftContext {
+  margin: var(--space-1) 0 0;
+  color: var(--ink-tertiary);
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.draftActions {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.saveDraftButton,
+.saveDialogButton,
+.cancelButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: var(--control-min-block);
+  max-width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--amp-amber-strong);
+  border-radius: var(--radius-control);
+  color: var(--raised-surface);
+  background: var(--amp-amber-strong);
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 750;
+  text-align: center;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.cancelButton {
+  border-color: var(--edge-emphasis);
+  color: var(--ink-primary);
+  background: var(--raised-surface);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .saveDraftButton:hover:not(:disabled),
+  .saveDialogButton:hover:not(:disabled) {
+    border-color: var(--button-primary-hover);
+    background: var(--button-primary-hover);
+  }
+
+  .cancelButton:hover:not(:disabled) {
+    background: var(--button-secondary-hover);
+  }
+}
+
+.saveDraftButton:focus-visible,
+.saveDialogButton:focus-visible,
+.cancelButton:focus-visible,
+.inlineRetry:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.saveDraftButton:disabled,
+.saveDialogButton:disabled,
+.cancelButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.pageNotice {
+  max-width: 48rem;
+  margin-block: 0 var(--space-4);
+}
+
+.pageNotice :global(p) {
+  margin: 0;
+}
+
+.inlineRetry {
+  min-block-size: var(--control-min-block);
+  margin-block-start: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--edge-emphasis);
+  border-radius: var(--radius-control);
+  color: var(--ink-primary);
+  background: var(--raised-surface);
+  font: inherit;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nameDialog,
+.leaveDialog {
+  width: min(32rem, calc(100vw - 2rem));
+  max-height: min(90dvh, 40rem);
+  overflow: auto;
+}
+
+.dialogForm {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+  padding-block-start: var(--space-2);
+}
+
+.dialogForm label {
+  color: var(--ink-secondary);
+  font-size: var(--text-sm);
+  font-weight: 750;
+}
+
+.dialogForm label span,
+.characterHint {
+  color: var(--ink-tertiary);
+  font-size: var(--text-xs);
+  font-weight: 400;
+}
+
+.dialogForm input {
+  width: 100%;
+  min-width: 0;
+  min-height: var(--control-min-block);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--edge-emphasis);
+  border-radius: var(--radius-control);
+  color: var(--ink-primary);
+  background: var(--control-inset);
+  font: inherit;
+}
+
+.dialogForm input:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.characterHint {
+  margin: 0;
+}
+
+.dialogActions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block-start: var(--space-3);
+}
+
+.layout {
+  --customizer-option-layout: strip;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "tabs"
+    "canvas"
+    "tray"
+    "trigger";
+  align-items: start;
+  gap: var(--customizer-workbench-gap);
+  min-width: 0;
+}
+
+.tabsSlot,
+.canvasSlot,
+.traySlot,
+.checkoutTriggerSlot,
+.checkoutSlot {
+  min-width: 0;
+}
+
+.tabsSlot {
+  grid-area: tabs;
+  overflow: visible;
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-card);
+  background-color: var(--raised-surface);
+}
+
+.canvasSlot {
+  grid-area: canvas;
+}
+
+.traySlot {
+  grid-area: tray;
+  overflow: visible;
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-card);
+  background-color: var(--raised-surface);
+}
+
+.checkoutTriggerSlot {
+  grid-area: trigger;
+  padding-block-end: max(var(--space-2), env(safe-area-inset-bottom));
+}
+
+.checkoutSlot {
+  display: none;
+  grid-area: checkout;
+}
+
+@media (max-width: 39.99rem) {
+  :global(html):has(.page) {
+    scroll-padding-block-end: calc(var(--space-4) + env(safe-area-inset-bottom));
+  }
+
+  .main {
+    padding-block-start: var(--space-4);
+  }
+
+  .intro {
+    align-items: stretch;
+    flex-direction: column;
+    gap: var(--space-3);
+    margin-block-end: var(--space-4);
+  }
+
+  .draftActions {
+    position: relative;
+    justify-content: stretch;
+  }
+
+  .draftActions > :global(button) {
+    flex: 1 1 10rem;
+  }
+
+  .saveDraftButton {
+    flex: 1 1 10rem;
+  }
+}
+
+@media (max-width: 39.99rem) and (min-height: 34rem) {
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) {
+    display: flex;
+    flex-direction: column;
+    block-size: 100dvh;
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) > header {
+    flex: 0 0 auto;
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .main {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-block-size: 0;
+    padding-block: var(--space-2) max(var(--space-2), env(safe-area-inset-bottom));
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .intro {
+    flex: 0 0 auto;
+    margin-block-end: var(--space-2);
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .intro h1 {
+    font-size: var(--text-xl);
+    line-height: 1.1;
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .layout {
+    flex: 1 1 auto;
+    grid-template-rows: auto minmax(min-content, 1fr) auto auto;
+    align-items: stretch;
+    gap: var(--space-2);
+    min-block-size: 0;
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .tabsSlot,
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .traySlot {
+    min-block-size: 0;
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .canvasSlot {
+    min-block-size: var(--customizer-mobile-preview-min);
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .canvasSlot > * {
+    block-size: 100%;
+  }
+
+  .page:not(:has(.errorBanner, [data-preview-asset-warning])) .checkoutTriggerSlot {
+    padding-block-end: 0;
+  }
+
+  .page[data-content-flow-fallback="true"] {
+    block-size: auto;
+    min-block-size: 100dvh;
+  }
+
+  .page[data-content-flow-fallback="true"] .main,
+  .page[data-content-flow-fallback="true"] .layout {
+    flex: 0 0 auto;
+    min-block-size: auto;
+  }
+
+  .page[data-content-flow-fallback="true"] .layout {
+    grid-template-rows: auto auto auto auto;
+  }
+
+  .page[data-content-flow-fallback="true"] .tabsSlot,
+  .page[data-content-flow-fallback="true"] .canvasSlot,
+  .page[data-content-flow-fallback="true"] .traySlot {
+    min-block-size: auto;
+  }
+
+  .page[data-content-flow-fallback="true"] .canvasSlot > *,
+  .page[data-content-flow-fallback="true"] .traySlot > * {
+    block-size: auto;
+  }
+
+  .page[data-content-flow-fallback="true"] .traySlot > * {
+    grid-template-rows: auto;
+  }
+}
+
+@media (min-width: 56rem) and (max-width: 79.99rem) and (orientation: landscape) and (min-height: 40rem) {
+  .layout {
+    --customizer-option-layout: grid;
+    grid-template-columns:
+      minmax(var(--customizer-config-min-inline), 0.9fr)
+      minmax(0, 1.25fr);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      "tabs canvas"
+      "tray canvas"
+      "trigger canvas";
+    align-items: stretch;
+    min-block-size: min(48rem, calc(100dvh - 12rem));
+  }
+
+  .tabsSlot {
+    border-end-start-radius: 0;
+    border-end-end-radius: 0;
+  }
+
+  .traySlot {
+    min-block-size: 0;
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
+  }
+
+  .checkoutTriggerSlot {
+    align-self: end;
+    padding-block-end: 0;
+  }
+
+  .canvasSlot > * {
+    block-size: 100%;
+  }
+}
+
+@media (min-width: 80rem) and (min-height: 37rem) {
+  :global(html):has(.page:not([data-content-flow-fallback="true"])),
+  :global(body):has(.page:not([data-content-flow-fallback="true"])) {
+    overflow: hidden;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) {
+    display: flex;
+    flex-direction: column;
+    block-size: 100dvh;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) > header {
+    flex: 0 0 auto;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .main {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-block-size: 0;
+    padding-block: var(--space-2);
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .intro {
+    flex: 0 0 auto;
+    margin-block-end: var(--space-2);
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .intro h1 {
+    font-size: var(--text-lg);
+    line-height: 1.1;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .layout {
+    --customizer-option-layout: grid;
+    flex: 1 1 auto;
+    grid-template-columns:
+      var(--customizer-stage-rail-width)
+      minmax(var(--customizer-config-min-inline), 1.1fr)
+      minmax(0, 2fr)
+      minmax(var(--customizer-checkout-min-inline), 0.9fr);
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-areas: "tabs tray canvas checkout";
+    align-items: stretch;
+    min-block-size: 0;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .tabsSlot {
+    --customizer-stage-navigation-display: flex;
+    --customizer-stage-navigation-block-size: 100%;
+    --customizer-stage-list-flex: 1 1 0;
+    --customizer-stage-tab-flex: 1 1 0;
+    --customizer-stage-list-display: flex;
+    --customizer-stage-list-direction: column;
+    --customizer-stage-tab-min-block: var(--control-min-block);
+    --customizer-stage-icon-size: 1.125rem;
+    --customizer-stage-tab-gap: 2px;
+    min-block-size: 0;
+    overflow: hidden;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .traySlot,
+  .page:not([data-content-flow-fallback="true"]) .canvasSlot {
+    min-block-size: 0;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .traySlot > *,
+  .page:not([data-content-flow-fallback="true"]) .canvasSlot > * {
+    block-size: 100%;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .checkoutSlot {
+    display: block;
+    min-block-size: 0;
+    max-block-size: 100%;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scroll-padding-block-end: var(--space-4);
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .checkoutTriggerSlot {
+    display: contents;
+  }
+
+  .page:not([data-content-flow-fallback="true"]) .checkoutTriggerSlot > button {
+    display: none;
+  }
+
+}
+
+@media (min-width: 80rem) and (min-height: 37rem) {
+  .page[data-content-flow-fallback="true"] {
+    display: block;
+    block-size: auto;
+  }
+
+  .page[data-content-flow-fallback="true"] .layout {
+    --customizer-option-layout: strip;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:
+      "tabs"
+      "canvas"
+      "tray"
+      "checkout";
+    align-items: start;
+    min-block-size: auto;
+  }
+
+  .page[data-content-flow-fallback="true"] .tabsSlot {
+    overflow: visible;
+  }
+
+  .page[data-content-flow-fallback="true"] .canvasSlot > *,
+  .page[data-content-flow-fallback="true"] .traySlot > * {
+    block-size: auto;
+  }
+
+  .page[data-content-flow-fallback="true"] .checkoutSlot {
+    display: block;
+    min-block-size: auto;
+    max-block-size: none;
+    overflow: visible;
+    overscroll-behavior: auto;
+  }
+
+  .page[data-content-flow-fallback="true"] .checkoutTriggerSlot {
+    display: none;
+  }
+}
+
+@media (min-width: 40rem) and (max-height: 36.99rem) {
+  .main,
+  .layout,
+  .tabsSlot,
+  .traySlot,
+  .canvasSlot {
+    min-block-size: auto;
+    overflow: visible;
+  }
+}
+
+@media (forced-colors: active) {
+  .tabsSlot,
+  .traySlot,
+  .checkoutSlot {
+    border-color: CanvasText;
+  }
+}

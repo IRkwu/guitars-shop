@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Warmoth 6150 Medium Jumbo Wide nickel/silver</title>
+  <view id="thumbnail" viewBox="124 137 26 17"/>
+  <view id="detail" viewBox="124 137 26 17"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="92.0115" y1="73.1074" x2="95.9885" y2="73.1074" stroke-width="0.35"/>
+    <line x1="91.9752" y1="77.9282" x2="96.0248" y2="77.9282" stroke-width="0.35"/>
+    <line x1="91.9409" y1="82.4784" x2="96.0591" y2="82.4784" stroke-width="0.35"/>
+    <line x1="91.9086" y1="86.7733" x2="96.0914" y2="86.7733" stroke-width="0.35"/>
+    <line x1="91.878" y1="90.827" x2="96.122" y2="90.827" stroke-width="0.35"/>
+    <line x1="91.8492" y1="94.6533" x2="96.1508" y2="94.6533" stroke-width="0.35"/>
+    <line x1="91.822" y1="98.2648" x2="96.178" y2="98.2648" stroke-width="0.35"/>
+    <line x1="91.7963" y1="101.6736" x2="96.2037" y2="101.6736" stroke-width="0.35"/>
+    <line x1="91.7721" y1="104.8911" x2="96.2279" y2="104.8911" stroke-width="0.35"/>
+    <line x1="91.7492" y1="107.928" x2="96.2508" y2="107.928" stroke-width="0.35"/>
+    <line x1="91.7276" y1="110.7944" x2="96.2724" y2="110.7944" stroke-width="0.35"/>
+    <line x1="91.7072" y1="113.5" x2="96.2928" y2="113.5" stroke-width="0.35"/>
+    <line x1="91.688" y1="116.0537" x2="96.312" y2="116.0537" stroke-width="0.35"/>
+    <line x1="91.6698" y1="118.4641" x2="96.3302" y2="118.4641" stroke-width="0.35"/>
+    <line x1="91.6526" y1="120.7392" x2="96.3474" y2="120.7392" stroke-width="0.35"/>
+    <line x1="91.6365" y1="122.8866" x2="96.3635" y2="122.8866" stroke-width="0.35"/>
+    <line x1="91.6212" y1="124.9135" x2="96.3788" y2="124.9135" stroke-width="0.35"/>
+    <line x1="91.6068" y1="126.8266" x2="96.3932" y2="126.8266" stroke-width="0.35"/>
+    <line x1="91.5932" y1="128.6324" x2="96.4068" y2="128.6324" stroke-width="0.35"/>
+    <line x1="91.5803" y1="130.3368" x2="96.4197" y2="130.3368" stroke-width="0.35"/>
+    <line x1="91.5682" y1="131.9455" x2="96.4318" y2="131.9455" stroke-width="0.35"/>
+    <line x1="91.5568" y1="133.464" x2="96.4432" y2="133.464" stroke-width="0.35"/>
+  </g>
+  <g stroke="#202020" stroke-width="0.35" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130.400 147 C130.400 142.05 133.172 141.05 137 141.05 C140.828 141.05 143.600 142.05 143.600 147 Z"/>
+    <path d="M135.88 147 v1.15 l-.72 .65 .72 .2 v.78 l-.72 .65 .72 .2 v1.55 h2.24 v-1.55 l.72 -.2 -.72 -.65 v-.78 l.72 -.2 -.72 -.65 v-1.15"/>
+    <path d="M125 147 h5.400 M143.600 147 H149" stroke-dasharray="1 .7"/>
+  </g>
+</svg>

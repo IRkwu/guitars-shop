@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Lace Sensor Gold + SP90-1b</title>
+  <view id="thumbnail" viewBox="87 141.8 14 15.4"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <g data-pickup-position="neck" data-pickup-model="lace">
+      <rect x="89.18" y="143.45" width="9.64" height="2.46" rx="1.03"/>
+      <circle cx="88.55" cy="144.68" r="0.28"/>
+      <circle cx="99.45" cy="144.68" r="0.28"/>
+      <path d="M90.1 144.15 H97.9" stroke-width="0.16"/>
+    </g>
+    <g data-pickup-position="bridge" data-pickup-model="sp90-1b">
+      <rect x="88.17" y="150.08" width="11.66" height="4.52" rx="0.57"/>
+      <circle cx="90.62" cy="152.34" r="0.23"/>
+      <circle cx="91.972" cy="152.34" r="0.23"/>
+      <circle cx="93.324" cy="152.34" r="0.23"/>
+      <circle cx="94.676" cy="152.34" r="0.23"/>
+      <circle cx="96.028" cy="152.34" r="0.23"/>
+      <circle cx="97.38" cy="152.34" r="0.23"/>
+      <circle cx="91.32" cy="153.42" r="0.28"/>
+      <circle cx="96.68" cy="153.42" r="0.28"/>
+      <path d="M91.18 153.42 h.28 M96.54 153.42 h.28" stroke-width="0.16"/>
+    </g>
+  </g>
+</svg>

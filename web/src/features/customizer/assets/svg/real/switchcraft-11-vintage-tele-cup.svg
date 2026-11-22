@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Switchcraft 11 mono + StewMac cazoleta vintage Tele</title>
+  <view id="thumbnail" viewBox="123 139 56 30"/>
+  <view id="detail" viewBox="123 139 56 30"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="110.7" cy="171.5" rx="1.17" ry="1.85"/>
+    <ellipse cx="110.7" cy="171.5" rx="0.83" ry="1.33"/>
+    <ellipse cx="110.7" cy="171.5" rx="0.36" ry="0.67"/>
+    <path d="M110.12 170.46 Q109.82 171.5 110.12 172.54" stroke-width="0.23"/>
+  </g>
+  <g stroke="#202020" stroke-width="0.57" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="137" cy="154" r="8"/>
+    <circle cx="137" cy="154" r="6.65"/>
+    <circle cx="137" cy="154" r="3.2"/>
+    <path d="M132.3 150.6 Q130.7 154 132.3 157.4 M141.7 150.6 Q143.3 154 141.7 157.4"/>
+    <path d="M151 146 Q153.2 147 154.4 150 H159 V158 H154.4 Q153.2 161 151 162 M151 146 V162"/>
+    <path d="M155.4 149.8 V147 L158.8 145.7 V149.8 M155.4 158.2 V161 L158.8 162.3 V158.2"/>
+    <rect x="158.8" y="151.75" width="4" height="4.5" rx="0.2"/>
+    <path d="M162.8 152.5 H166 l3 -3 h3.5 l3.3 2.5 M162.8 155.5 H166 l2.5 3.3 h6.5"/>
+    <circle cx="175.8" cy="152" r="0.6"/>
+    <circle cx="175" cy="158.8" r="0.6"/>
+  </g>
+</svg>

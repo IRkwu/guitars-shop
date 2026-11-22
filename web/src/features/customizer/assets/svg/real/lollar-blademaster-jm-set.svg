@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Lollar Blademaster mástil + puente</title>
+  <view id="thumbnail" viewBox="85.5 141.5 17 14.5"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <g data-pickup-position="neck" data-pickup-model="blade">
+      <path d="M88.2 142.8 H99.8 Q100.4 142.8 100.4 143.4 V143.95000000000002 H101 V145.65 H100.4 V146.20000000000002 Q100.4 146.8 99.8 146.8 H88.2 Q87.6 146.8 87.6 146.20000000000002 V145.65 H87 V143.95000000000002 H87.6 V143.4 Q87.6 142.8 88.2 142.8 Z"/>
+      <circle cx="87.37" cy="144.32" r="0.16"/>
+      <circle cx="87.37" cy="145.28" r="0.16"/>
+      <circle cx="100.63" cy="144.32" r="0.16"/>
+      <circle cx="100.63" cy="145.28" r="0.16"/>
+      <rect x="89.8" y="144.49" width="8.4" height="0.62" rx="0.21"/>
+    </g>
+    <g data-pickup-position="bridge" data-pickup-model="blade">
+      <path d="M88.2 150.4 H99.8 Q100.4 150.4 100.4 151.0 V151.55 H101 V153.25 H100.4 V153.8 Q100.4 154.4 99.8 154.4 H88.2 Q87.6 154.4 87.6 153.8 V153.25 H87 V151.55 H87.6 V151.0 Q87.6 150.4 88.2 150.4 Z"/>
+      <circle cx="87.37" cy="151.92" r="0.16"/>
+      <circle cx="87.37" cy="152.88" r="0.16"/>
+      <circle cx="100.63" cy="151.92" r="0.16"/>
+      <circle cx="100.63" cy="152.88" r="0.16"/>
+      <rect x="89.8" y="152.09" width="8.4" height="0.62" rx="0.21"/>
+    </g>
+  </g>
+</svg>

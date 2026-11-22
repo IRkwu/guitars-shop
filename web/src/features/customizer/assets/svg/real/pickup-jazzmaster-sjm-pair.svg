@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Pareja Jazzmaster: pastillas Jazzmaster SJM en mástil y puente</title>
+  <g stroke="#202020" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round">
+    <g data-pickup-position="neck" data-pickup-model="sjm-jazzmaster">
+      <rect x="88.42" y="143.36" width="11.16" height="3.08" rx=".28"/>
+      <rect x="88.95" y="143.72" width="10.1" height="2.35" rx=".12" stroke-width=".22"/>
+      <g stroke-width=".22"><circle cx="89.52" cy="144.89" r=".25"/><circle cx="91.31" cy="144.89" r=".25"/><circle cx="93.1" cy="144.89" r=".25"/><circle cx="94.9" cy="144.89" r=".25"/><circle cx="96.69" cy="144.89" r=".25"/><circle cx="98.48" cy="144.89" r=".25"/></g>
+    </g>
+    <g data-pickup-position="bridge" data-pickup-model="sjm-jazzmaster">
+      <rect x="88.42" y="151.08" width="11.16" height="3.08" rx=".28"/>
+      <rect x="88.95" y="151.44" width="10.1" height="2.35" rx=".12" stroke-width=".22"/>
+      <g stroke-width=".22"><circle cx="89.52" cy="152.61" r=".25"/><circle cx="91.31" cy="152.61" r=".25"/><circle cx="93.1" cy="152.61" r=".25"/><circle cx="94.9" cy="152.61" r=".25"/><circle cx="96.69" cy="152.61" r=".25"/><circle cx="98.48" cy="152.61" r=".25"/></g>
+    </g>
+  </g>
+</svg>

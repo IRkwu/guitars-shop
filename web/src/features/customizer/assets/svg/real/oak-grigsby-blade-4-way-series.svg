@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Oak Grigsby cuchilla de 4 posiciones en serie</title>
+  <view id="thumbnail" viewBox="121 132 74 48"/>
+  <view id="detail" viewBox="121 132 74 48"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="0.23">
+      <path d="M98.8 144.2 C100 144.2 100.3 146 100.4 149 L100.6 152 Q100.6 153.4 102.05 153.5"/>
+      <path d="M99.2 151.95 C101.3 151.94 101.6 152.73 102.1 153.8"/>
+      <path d="M103.3 155 Q105.8 157 104.7 160.8 L104.45 164.1 Q104.8 168.2 109.1 171.2"/>
+      <path d="M104.85 163.9 Q107.5 163.9 106.2 166.85 Q106 168.1 104.2 168.65" stroke-dasharray=".6 .54"/>
+    </g>
+    <rect x="102.63" y="152.32" width="0.74" height="3.36" rx="0.36"/>
+    <circle cx="103" cy="151.5" r="0.21"/>
+    <circle cx="103" cy="156.5" r="0.21"/>
+    <rect x="102.52" y="153.53" width="0.96" height="0.65" rx="0.19"/>
+    <path d="M103.4 153.2 Q106.5 151 104.2 148.3 Q102.4 146.1 99.4 145.2" stroke-width="0.22"/>
+  </g>
+  <g stroke="#202020" stroke-width="0.56" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="124" y="138" width="10" height="6" rx="0.8"/>
+    <rect x="124" y="153" width="10" height="6" rx="0.8"/>
+    <path d="M126 141 q1 -2 2 0 t2 0 t2 0 M126 156 q1 -2 2 0 t2 0 t2 0"/>
+    <path d="M134 141 H138 V146 H148.5 M134 156 H138 V154 H157.5"/>
+    <path d="M153 158 V164 H168 V150 H174 M168 164 H184 V158 H189"/>
+    <circle cx="177" cy="150" r="3"/>
+    <circle cx="177" cy="164" r="3"/>
+    <path d="M177 150 l1.6 -2 M177 164 l1.6 -2 M180 150 H184 V158 M174 164 H168"/>
+    <path d="M177 167 V169 M174.6 169 H179.4 M174.6 170.5 H179.4 M177 170.5 V174"/>
+    <path d="M189 158 l2.4 -2.6 v-2.4 M189 164 h2.4 v10 H129 V159 M129 153 V144 M174.5 151.6 V174 M177 174 v2 M174.5 176 h5 M175.4 177.3 h3.2"/>
+    <path d="M124 140 V134 H159 V144 M124 155 V167 H153 V162" stroke-dasharray="1 .7"/>
+    <path d="M144 141 H162 L164 143 V156 L162 158 H144 L142 156 V143 Z"/>
+    <path d="M146 148.3 H160 V151.7 H146 Z"/>
+    <circle cx="143" cy="150" r="0.75"/>
+    <circle cx="163" cy="150" r="0.75"/>
+    <path d="M152.5 150 l3.2 -8.5 h2.2 l-3.5 8.5 Z"/>
+    <circle cx="148.5" cy="146" r="0.61"/>
+    <circle cx="151.5" cy="146" r="0.61"/>
+    <circle cx="154.5" cy="146" r="0.61"/>
+    <circle cx="157.5" cy="146" r="0.61"/>
+    <circle cx="148.5" cy="154" r="0.61"/>
+    <circle cx="151.5" cy="154" r="0.61"/>
+    <circle cx="154.5" cy="154" r="0.61"/>
+    <circle cx="157.5" cy="154" r="0.61"/>
+  </g>
+</svg>

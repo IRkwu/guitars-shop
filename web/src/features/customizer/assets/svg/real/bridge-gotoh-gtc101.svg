@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Gotoh GTC101 C</title>
+  <view id="thumbnail" viewBox="86 155 16 10.5"/>
+  <g stroke="#202020" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88.6 157.45 H99.4 V162.68 Q99.4 163 99.08 163 H88.92 Q88.6 163 88.6 162.68 Z"/>
+    <g>
+      <rect x="89.72" y="158.35" width="1.2" height="1.77" rx="0.15"/>
+      <line x1="90.32" y1="158.67" x2="90.32" y2="159.88" stroke-width="0.22"/>
+    </g>
+    <g>
+      <rect x="91.192" y="158.35" width="1.2" height="1.77" rx="0.15"/>
+      <line x1="91.792" y1="158.67" x2="91.792" y2="159.88" stroke-width="0.22"/>
+    </g>
+    <g>
+      <rect x="92.664" y="158.35" width="1.2" height="1.77" rx="0.15"/>
+      <line x1="93.264" y1="158.67" x2="93.264" y2="159.88" stroke-width="0.22"/>
+    </g>
+    <g>
+      <rect x="94.136" y="158.35" width="1.2" height="1.77" rx="0.15"/>
+      <line x1="94.736" y1="158.67" x2="94.736" y2="159.88" stroke-width="0.22"/>
+    </g>
+    <g>
+      <rect x="95.608" y="158.35" width="1.2" height="1.77" rx="0.15"/>
+      <line x1="96.208" y1="158.67" x2="96.208" y2="159.88" stroke-width="0.22"/>
+    </g>
+    <g>
+      <rect x="97.08" y="158.35" width="1.2" height="1.77" rx="0.15"/>
+      <line x1="97.68" y1="158.67" x2="97.68" y2="159.88" stroke-width="0.22"/>
+    </g>
+    <circle cx="90.32" cy="160.74" r="0.14"/>
+    <circle cx="91.792" cy="160.74" r="0.14"/>
+    <circle cx="93.264" cy="160.74" r="0.14"/>
+    <circle cx="94.736" cy="160.74" r="0.14"/>
+    <circle cx="96.208" cy="160.74" r="0.14"/>
+    <circle cx="97.68" cy="160.74" r="0.14"/>
+    <circle cx="89.22" cy="158.03" r="0.25"/>
+    <circle cx="98.78" cy="158.03" r="0.25"/>
+    <circle cx="89.25" cy="162.36" r="0.25"/>
+    <circle cx="94" cy="162.36" r="0.25"/>
+    <circle cx="98.75" cy="162.36" r="0.25"/>
+  </g>
+</svg>

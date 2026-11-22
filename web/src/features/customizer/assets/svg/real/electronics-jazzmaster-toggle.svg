@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="72.5 42 44 150" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Circuito Jazzmaster de dos pastillas con selector toggle</title>
+  <g stroke="#202020" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 90.6 145.2 C 89.2 148.5 91 151.5 94 152.5 M 94 145.2 C 91.9 145.4 91.1 145.5 90.6 145.2 M 90.6 145.2 C 87.8 151 90.4 157.5 100.4 166.3"/>
+    <g data-switch="jazzmaster-toggle"><circle cx="85.1" cy="145.2" r=".94"/><circle cx="85.1" cy="145.2" r=".64"/><path d="M 85.1 145.2 l .35 -.95 l .46 -.11"/></g>
+    <path d="M 85.8 146.3 C 88.5 149.8 92.6 152.1 94 151.1 M 86.4 146.2 C 89.6 151.4 95.1 154.2 100.4 166.3" stroke-width=".22"/>
+  </g>
+</svg>
