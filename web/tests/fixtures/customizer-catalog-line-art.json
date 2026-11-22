@@ -1,0 +1,683 @@
+{
+  "stage_order": [
+    "body",
+    "neck",
+    "headstock",
+    "frets",
+    "pickup",
+    "electronics",
+    "potentiometer",
+    "jack",
+    "bridge"
+  ],
+  "bodies": [
+    {
+      "code": "warmoth-strat-s14539-p90-gotoh101-sidejack",
+      "name": "Warmoth configurable Strat body S-14539 — Strat single-coil neck + P90 bridge, Gotoh 101 hardtail, side jack",
+      "description": null,
+      "sale_price": 11250,
+      "stock": 2,
+      "image_link": null,
+      "stage_requirements": {
+        "neck": "required",
+        "headstock": "required",
+        "frets": "required",
+        "pickup": "required",
+        "electronics": "required",
+        "potentiometer": "required",
+        "jack": "required",
+        "bridge": "required"
+      }
+    },
+    {
+      "code": "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+      "name": "Warmoth configurable Tele body PT-9411 — Strat single-coil neck + Tele single-coil bridge, custom Gotoh 101 hardtail",
+      "description": null,
+      "sale_price": 12500,
+      "stock": 3,
+      "image_link": null,
+      "stage_requirements": {
+        "neck": "required",
+        "headstock": "required",
+        "frets": "required",
+        "pickup": "required",
+        "electronics": "required",
+        "potentiometer": "required",
+        "jack": "required",
+        "bridge": "required"
+      }
+    },
+    {
+      "code": "warmoth-jazzmaster-jmp1596-gotoh101-sidejack",
+      "name": "Warmoth Jazzmaster body JMP-1596 — Jazzmaster pickup rout, custom Gotoh 101 hardtail, 7/8-inch side jack",
+      "description": null,
+      "sale_price": 13750,
+      "stock": 4,
+      "image_link": null,
+      "stage_requirements": {
+        "neck": "required",
+        "headstock": "required",
+        "frets": "required",
+        "pickup": "required",
+        "electronics": "required",
+        "potentiometer": "required",
+        "jack": "required",
+        "bridge": "required"
+      }
+    }
+  ],
+  "components": [
+    {
+      "code": "warmoth-strat-neck-22-standard-thin",
+      "name": "Warmoth custom Strat neck — Standard Thin, 22 frets, Strat heel",
+      "type": "neck",
+      "subtype": null,
+      "sale_price": 15000,
+      "stock": 5,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "warmoth-strat-neck-22-fatback",
+      "name": "Warmoth custom Strat neck — Fatback, 22 frets, Strat heel",
+      "type": "neck",
+      "subtype": null,
+      "sale_price": 16250,
+      "stock": 1,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "warmoth-strat-neck-22-59-roundback",
+      "name": "Warmoth custom Strat neck — 59 Roundback, 22 frets, Strat heel",
+      "type": "neck",
+      "subtype": null,
+      "sale_price": 17500,
+      "stock": 2,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "gotoh-sg381-inline6-chrome",
+      "name": "Gotoh SG381 six-in-line tuners — chrome",
+      "type": "headstock",
+      "subtype": null,
+      "sale_price": 18750,
+      "stock": 3,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "gotoh-sg381-inline6-gold",
+      "name": "Gotoh SG381 six-in-line tuners — gold",
+      "type": "headstock",
+      "subtype": null,
+      "sale_price": 20000,
+      "stock": 4,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "gotoh-sg381-inline6-black-chrome",
+      "name": "Gotoh SG381 six-in-line tuners — black chrome",
+      "type": "headstock",
+      "subtype": null,
+      "sale_price": 21250,
+      "stock": 5,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "warmoth-fretwire-6230-nickel-silver",
+      "name": "Warmoth 6230 Vintage Small nickel/silver",
+      "type": "frets",
+      "subtype": null,
+      "sale_price": 22500,
+      "stock": 1,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "warmoth-fretwire-6105-nickel-silver",
+      "name": "Warmoth 6105 Medium Jumbo Narrow nickel/silver",
+      "type": "frets",
+      "subtype": null,
+      "sale_price": 23750,
+      "stock": 2,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "warmoth-fretwire-6150-nickel-silver",
+      "name": "Warmoth 6150 Medium Jumbo Wide nickel/silver",
+      "type": "frets",
+      "subtype": null,
+      "sale_price": 25000,
+      "stock": 3,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-ssl-1-sp90-1",
+      "name": "Custom Seymour Duncan pair — SSL-1 Strat neck + SP90-1 P90 bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 26250,
+      "stock": 4,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-ssl-2-sp90-2",
+      "name": "Custom Seymour Duncan pair — SSL-2 Strat neck + SP90-2 P90 bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 27500,
+      "stock": 5,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-ssl-3-sp90-3",
+      "name": "Custom Seymour Duncan pair — SSL-3 Strat neck + SP90-3 P90 bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 28750,
+      "stock": 1,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-ssl-1-stl-1",
+      "name": "Custom Seymour Duncan pair — SSL-1 Strat neck + STL-1 Tele bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 30000,
+      "stock": 2,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-ssl-2-stl-2",
+      "name": "Custom Seymour Duncan pair — SSL-2 Strat neck + STL-2 Tele bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 31250,
+      "stock": 3,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-ssl-3-stl-3",
+      "name": "Custom Seymour Duncan pair — SSL-3 Strat neck + STL-3 Tele bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 32500,
+      "stock": 4,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-sjm-1-neck-bridge",
+      "name": "Custom Seymour Duncan pair — SJM-1 Jazzmaster neck + bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 33750,
+      "stock": 5,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-sjm-2-neck-bridge",
+      "name": "Custom Seymour Duncan pair — SJM-2 Jazzmaster neck + bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 35000,
+      "stock": 1,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "seymour-duncan-pair-sjm-3-neck-bridge",
+      "name": "Custom Seymour Duncan pair — SJM-3 Jazzmaster neck + bridge",
+      "type": "pickup",
+      "subtype": null,
+      "sale_price": 36250,
+      "stock": 2,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-2pickup-toggle-wiring-022uf",
+      "name": "Custom 2-pickup toggle wiring — 0.022 uF capacitor",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 37500,
+      "stock": 3,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-2pickup-toggle-wiring-047uf",
+      "name": "Custom 2-pickup toggle wiring — 0.047 uF capacitor",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 38750,
+      "stock": 4,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-2pickup-toggle-wiring-047uf-001uf",
+      "name": "Custom 2-pickup toggle wiring — 0.047 uF plus 0.001 uF option",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 40000,
+      "stock": 5,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-tele-wiring-3way-047uf",
+      "name": "Tele 2-pickup/3-way wiring configuration — 0.047 uF tone capacitor",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 41250,
+      "stock": 1,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-tele-wiring-3way-047uf-001uf",
+      "name": "Tele 2-pickup/3-way wiring configuration — 0.047 uF plus 0.001 uF",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 42500,
+      "stock": 2,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-tele-wiring-3way-047uf-001uf-custom",
+      "name": "Tele 2-pickup/3-way wiring configuration — configurable capacitor values",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 43750,
+      "stock": 3,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-jazzmaster-toggle-wiring-022uf",
+      "name": "Jazzmaster 2-pickup/2-control toggle wiring configuration — 0.022 uF",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 45000,
+      "stock": 4,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-jazzmaster-toggle-wiring-047uf",
+      "name": "Jazzmaster 2-pickup/2-control toggle wiring configuration — 0.047 uF",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 46250,
+      "stock": 5,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "stewmac-jazzmaster-toggle-wiring-047uf-001uf",
+      "name": "Jazzmaster 2-pickup/2-control toggle wiring configuration — 0.047 uF plus 0.001 uF",
+      "type": "electronics",
+      "subtype": null,
+      "sale_price": 47500,
+      "stock": 1,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "cts-450s-250k-split",
+      "name": "CTS 450S 250K fine-knurled split-shaft control pot",
+      "type": "potentiometer",
+      "subtype": null,
+      "sale_price": 48750,
+      "stock": 2,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "cts-450s-500k-split",
+      "name": "CTS 450S 500K fine-knurled split-shaft control pot",
+      "type": "potentiometer",
+      "subtype": null,
+      "sale_price": 50000,
+      "stock": 3,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "cts-450s-500k-long-split",
+      "name": "CTS 450S 500K fine-knurled long split-shaft control pot",
+      "type": "potentiometer",
+      "subtype": null,
+      "sale_price": 51250,
+      "stock": 4,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "jack-electrosocket-switchcraft-chrome",
+      "name": "Electrosocket + Switchcraft mono jack — chrome",
+      "type": "jack",
+      "subtype": null,
+      "sale_price": 52500,
+      "stock": 5,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "jack-electrosocket-switchcraft-black",
+      "name": "Electrosocket + Switchcraft mono jack — black",
+      "type": "jack",
+      "subtype": null,
+      "sale_price": 53750,
+      "stock": 1,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "jack-electrosocket-switchcraft-gold",
+      "name": "Electrosocket + Switchcraft mono jack — gold",
+      "type": "jack",
+      "subtype": null,
+      "sale_price": 55000,
+      "stock": 2,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "gotoh-gtc101-chrome",
+      "name": "Gotoh GTC101 brass-saddle hardtail bridge — chrome",
+      "type": "bridge",
+      "subtype": null,
+      "sale_price": 56250,
+      "stock": 3,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "gotoh-gtc101-gold",
+      "name": "Gotoh GTC101 brass-saddle hardtail bridge — gold",
+      "type": "bridge",
+      "subtype": null,
+      "sale_price": 57500,
+      "stock": 4,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    },
+    {
+      "code": "gotoh-gtc101-black-chrome",
+      "name": "Gotoh GTC101 brass-saddle hardtail bridge — black chrome",
+      "type": "bridge",
+      "subtype": null,
+      "sale_price": 58750,
+      "stock": 5,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "is_active": true,
+      "compatible_body_codes": [
+        "warmoth-strat-s14539-p90-gotoh101-sidejack",
+        "warmoth-tele-pt9411-stratneck-gotoh101-sidejack",
+        "warmoth-jazzmaster-jmp1596-gotoh101-sidejack"
+      ]
+    }
+  ]
+}

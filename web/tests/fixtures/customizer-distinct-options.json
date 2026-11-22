@@ -1,0 +1,1602 @@
+{
+  "stage_order": [
+    "body",
+    "neck",
+    "headstock",
+    "frets",
+    "pickup",
+    "electronics",
+    "potentiometer",
+    "jack",
+    "bridge"
+  ],
+  "bodies": [
+    {
+      "code": "warmoth-strat-510ts-assembly-v2",
+      "name": "Strat con trémolo de dos pivotes",
+      "description": null,
+      "image_link": null,
+      "stage_requirements": {
+        "neck": "required",
+        "headstock": "required",
+        "frets": "required",
+        "pickup": "required",
+        "electronics": "required",
+        "potentiometer": "required",
+        "jack": "required",
+        "bridge": "required"
+      },
+      "sale_price": 11250,
+      "stock": 2
+    },
+    {
+      "code": "warmoth-tele-gtc101-assembly-v2",
+      "name": "Tele con puente fijo GTC101",
+      "description": null,
+      "image_link": null,
+      "stage_requirements": {
+        "neck": "required",
+        "headstock": "required",
+        "frets": "required",
+        "pickup": "required",
+        "electronics": "required",
+        "potentiometer": "required",
+        "jack": "required",
+        "bridge": "required"
+      },
+      "sale_price": 12500,
+      "stock": 3
+    },
+    {
+      "code": "warmoth-jazzmaster-tom-assembly-v2",
+      "name": "Jazzmaster con Tune-o-matic y cordal",
+      "description": null,
+      "image_link": null,
+      "stage_requirements": {
+        "neck": "required",
+        "headstock": "required",
+        "frets": "required",
+        "pickup": "required",
+        "electronics": "required",
+        "potentiometer": "required",
+        "jack": "required",
+        "bridge": "required"
+      },
+      "sale_price": 13750,
+      "stock": 4
+    }
+  ],
+  "components": [
+    {
+      "code": "warmoth-strat-22-dots-sd91",
+      "name": "Warmoth Strat Vintage/Modern",
+      "type": "neck",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 15000,
+      "stock": 5,
+      "is_active": true
+    },
+    {
+      "code": "gotoh-sd91-05m-inline6",
+      "name": "Gotoh SD91-05M níquel, 6 en línea",
+      "type": "headstock",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 16250,
+      "stock": 1,
+      "is_active": true
+    },
+    {
+      "code": "warmoth-3-plus-3-22-trapezoids-sg381",
+      "name": "Warmoth GN-W Modern Tiltback 3+3",
+      "type": "neck",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 17500,
+      "stock": 2,
+      "is_active": true
+    },
+    {
+      "code": "gotoh-sg381-05-3-plus-3",
+      "name": "Gotoh SG381-05 cromo, 3+3",
+      "type": "headstock",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 18750,
+      "stock": 3,
+      "is_active": true
+    },
+    {
+      "code": "warmoth-meadowhawk-22-meadowhawk-sg301",
+      "name": "Warmoth Meadowhawk Modern Tiltback 3+3",
+      "type": "neck",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 20000,
+      "stock": 4,
+      "is_active": true
+    },
+    {
+      "code": "gotoh-sg301-20-3-plus-3",
+      "name": "Gotoh SG301-20 cromo, 3+3",
+      "type": "headstock",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 21250,
+      "stock": 5,
+      "is_active": true
+    },
+    {
+      "code": "warmoth-fretwire-6230-nickel-silver",
+      "name": "Warmoth 6230 Vintage Small nickel/silver",
+      "type": "frets",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 22500,
+      "stock": 1,
+      "is_active": true
+    },
+    {
+      "code": "warmoth-fretwire-6105-nickel-silver",
+      "name": "Warmoth 6105 Medium Jumbo Narrow nickel/silver",
+      "type": "frets",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 23750,
+      "stock": 2,
+      "is_active": true
+    },
+    {
+      "code": "warmoth-fretwire-6150-nickel-silver",
+      "name": "Warmoth 6150 Medium Jumbo Wide nickel/silver",
+      "type": "frets",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 25000,
+      "stock": 3,
+      "is_active": true
+    },
+    {
+      "code": "ssl1-sp901",
+      "name": "SSL-1 + SP90-1b",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2"
+      ],
+      "sale_price": 26250,
+      "stock": 4,
+      "is_active": true
+    },
+    {
+      "code": "shr1n-sp901",
+      "name": "SHR-1n + SP90-1b",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2"
+      ],
+      "sale_price": 27500,
+      "stock": 5,
+      "is_active": true
+    },
+    {
+      "code": "lace-gold-sp901",
+      "name": "Lace Sensor Gold + SP90-1b",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2"
+      ],
+      "sale_price": 28750,
+      "stock": 1,
+      "is_active": true
+    },
+    {
+      "code": "ssl1-stl1",
+      "name": "SSL-1 + STL-1",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-tele-gtc101-assembly-v2"
+      ],
+      "sale_price": 30000,
+      "stock": 2,
+      "is_active": true
+    },
+    {
+      "code": "shr1n-stl1",
+      "name": "SHR-1n + STL-1",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-tele-gtc101-assembly-v2"
+      ],
+      "sale_price": 31250,
+      "stock": 3,
+      "is_active": true
+    },
+    {
+      "code": "lace-gold-stl1",
+      "name": "Lace Sensor Gold + STL-1",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-tele-gtc101-assembly-v2"
+      ],
+      "sale_price": 32500,
+      "stock": 4,
+      "is_active": true
+    },
+    {
+      "code": "sjm1-set",
+      "name": "Seymour Duncan SJM-1 mástil + puente",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 33750,
+      "stock": 5,
+      "is_active": true
+    },
+    {
+      "code": "lollar-regal-jm-set",
+      "name": "Lollar Regal for Jazzmaster Standard Wind mástil + puente",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 35000,
+      "stock": 1,
+      "is_active": true
+    },
+    {
+      "code": "lollar-blademaster-jm-set",
+      "name": "Lollar Blademaster mástil + puente",
+      "type": "pickup",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 36250,
+      "stock": 2,
+      "is_active": true
+    },
+    {
+      "code": "switchcraft-short-toggle-3-way",
+      "name": "Switchcraft toggle corto de 3 posiciones",
+      "type": "electronics",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 37500,
+      "stock": 3,
+      "is_active": true
+    },
+    {
+      "code": "crl-blade-3-way",
+      "name": "CRL cuchilla de 3 posiciones",
+      "type": "electronics",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 38750,
+      "stock": 4,
+      "is_active": true
+    },
+    {
+      "code": "oak-grigsby-blade-4-way-series",
+      "name": "Oak Grigsby cuchilla de 4 posiciones en serie",
+      "type": "electronics",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2"
+      ],
+      "sale_price": 40000,
+      "stock": 5,
+      "is_active": true
+    },
+    {
+      "code": "cts-450s-short-250k-pair",
+      "name": "CTS 450S 3484 eje corto 250 kΩ",
+      "type": "potentiometer",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 41250,
+      "stock": 1,
+      "is_active": true
+    },
+    {
+      "code": "cts-450s-long-500k-pair",
+      "name": "CTS 450S 3486 eje largo 500 kΩ",
+      "type": "potentiometer",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-tele-gtc101-assembly-v2"
+      ],
+      "sale_price": 42500,
+      "stock": 2,
+      "is_active": true
+    },
+    {
+      "code": "cts-450s-dpdt-250k-pair",
+      "name": "CTS 450S 3908 DPDT corto + CTS 450S 3484, 250 kΩ",
+      "type": "potentiometer",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2",
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 43750,
+      "stock": 3,
+      "is_active": true
+    },
+    {
+      "code": "switchcraft-11-electrosocket",
+      "name": "Switchcraft 11 mono + Electrosocket #4284",
+      "type": "jack",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2",
+        "warmoth-tele-gtc101-assembly-v2"
+      ],
+      "sale_price": 45000,
+      "stock": 4,
+      "is_active": true
+    },
+    {
+      "code": "switchcraft-11-vintage-tele-cup",
+      "name": "Switchcraft 11 mono + StewMac cazoleta vintage Tele",
+      "type": "jack",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-tele-gtc101-assembly-v2"
+      ],
+      "sale_price": 46250,
+      "stock": 5,
+      "is_active": true
+    },
+    {
+      "code": "switchcraft-11-oval-plate",
+      "name": "Switchcraft 11 mono + StewMac placa oval plana #104657",
+      "type": "jack",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 47500,
+      "stock": 1,
+      "is_active": true
+    },
+    {
+      "code": "gotoh-gtc101-chrome",
+      "name": "Gotoh GTC101 C",
+      "type": "bridge",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-tele-gtc101-assembly-v2"
+      ],
+      "sale_price": 48750,
+      "stock": 2,
+      "is_active": true
+    },
+    {
+      "code": "gotoh-510ts-fe1-chrome-42",
+      "name": "Gotoh 510TS-FE1 C, bloque 42 mm",
+      "type": "bridge",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-strat-510ts-assembly-v2"
+      ],
+      "sale_price": 50000,
+      "stock": 3,
+      "is_active": true
+    },
+    {
+      "code": "gotoh-ge103b-t-ge101z-t-chrome",
+      "name": "Gotoh GE103B-T C + GE101Z-T C",
+      "type": "bridge",
+      "subtype": null,
+      "description": null,
+      "brand": null,
+      "material": null,
+      "image_link": null,
+      "compatible_body_codes": [
+        "warmoth-jazzmaster-tom-assembly-v2"
+      ],
+      "sale_price": 51250,
+      "stock": 4,
+      "is_active": true
+    }
+  ],
+  "assembly_options": {
+    "version": 2,
+    "options_by_body": {
+      "warmoth-strat-510ts-assembly-v2": {
+        "neck": [
+          "warmoth-strat-22-dots-sd91",
+          "warmoth-3-plus-3-22-trapezoids-sg381",
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "headstock": [
+          "gotoh-sd91-05m-inline6",
+          "gotoh-sg381-05-3-plus-3",
+          "gotoh-sg301-20-3-plus-3"
+        ],
+        "frets": [
+          "warmoth-fretwire-6230-nickel-silver",
+          "warmoth-fretwire-6105-nickel-silver",
+          "warmoth-fretwire-6150-nickel-silver"
+        ],
+        "pickup": [
+          "ssl1-sp901",
+          "shr1n-sp901",
+          "lace-gold-sp901"
+        ],
+        "electronics": [
+          "switchcraft-short-toggle-3-way",
+          "crl-blade-3-way",
+          "oak-grigsby-blade-4-way-series"
+        ],
+        "potentiometer": [
+          "cts-450s-short-250k-pair",
+          "cts-450s-long-500k-pair",
+          "cts-450s-dpdt-250k-pair"
+        ],
+        "jack": [
+          "switchcraft-11-electrosocket",
+          "switchcraft-11-vintage-tele-cup",
+          "switchcraft-11-oval-plate"
+        ],
+        "bridge": [
+          "gotoh-gtc101-chrome",
+          "gotoh-510ts-fe1-chrome-42",
+          "gotoh-ge103b-t-ge101z-t-chrome"
+        ]
+      },
+      "warmoth-tele-gtc101-assembly-v2": {
+        "neck": [
+          "warmoth-strat-22-dots-sd91",
+          "warmoth-3-plus-3-22-trapezoids-sg381",
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "headstock": [
+          "gotoh-sd91-05m-inline6",
+          "gotoh-sg381-05-3-plus-3",
+          "gotoh-sg301-20-3-plus-3"
+        ],
+        "frets": [
+          "warmoth-fretwire-6230-nickel-silver",
+          "warmoth-fretwire-6105-nickel-silver",
+          "warmoth-fretwire-6150-nickel-silver"
+        ],
+        "pickup": [
+          "ssl1-stl1",
+          "shr1n-stl1",
+          "lace-gold-stl1"
+        ],
+        "electronics": [
+          "switchcraft-short-toggle-3-way",
+          "crl-blade-3-way",
+          "oak-grigsby-blade-4-way-series"
+        ],
+        "potentiometer": [
+          "cts-450s-short-250k-pair",
+          "cts-450s-long-500k-pair",
+          "cts-450s-dpdt-250k-pair"
+        ],
+        "jack": [
+          "switchcraft-11-electrosocket",
+          "switchcraft-11-vintage-tele-cup",
+          "switchcraft-11-oval-plate"
+        ],
+        "bridge": [
+          "gotoh-gtc101-chrome",
+          "gotoh-510ts-fe1-chrome-42",
+          "gotoh-ge103b-t-ge101z-t-chrome"
+        ]
+      },
+      "warmoth-jazzmaster-tom-assembly-v2": {
+        "neck": [
+          "warmoth-strat-22-dots-sd91",
+          "warmoth-3-plus-3-22-trapezoids-sg381",
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "headstock": [
+          "gotoh-sd91-05m-inline6",
+          "gotoh-sg381-05-3-plus-3",
+          "gotoh-sg301-20-3-plus-3"
+        ],
+        "frets": [
+          "warmoth-fretwire-6230-nickel-silver",
+          "warmoth-fretwire-6105-nickel-silver",
+          "warmoth-fretwire-6150-nickel-silver"
+        ],
+        "pickup": [
+          "sjm1-set",
+          "lollar-regal-jm-set",
+          "lollar-blademaster-jm-set"
+        ],
+        "electronics": [
+          "switchcraft-short-toggle-3-way",
+          "crl-blade-3-way",
+          "oak-grigsby-blade-4-way-series"
+        ],
+        "potentiometer": [
+          "cts-450s-short-250k-pair",
+          "cts-450s-long-500k-pair",
+          "cts-450s-dpdt-250k-pair"
+        ],
+        "jack": [
+          "switchcraft-11-electrosocket",
+          "switchcraft-11-vintage-tele-cup",
+          "switchcraft-11-oval-plate"
+        ],
+        "bridge": [
+          "gotoh-gtc101-chrome",
+          "gotoh-510ts-fe1-chrome-42",
+          "gotoh-ge103b-t-ge101z-t-chrome"
+        ]
+      }
+    },
+    "constraints": [
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-gtc101-chrome",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      },
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-ge103b-t-ge101z-t-chrome",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      },
+      {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-510ts-fe1-chrome-42",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      },
+      {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-ge103b-t-ge101z-t-chrome",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-gtc101-chrome",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-510ts-fe1-chrome-42",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      },
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-vintage-tele-cup",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      },
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-oval-plate",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      },
+      {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-oval-plate",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-electrosocket",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-vintage-tele-cup",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      },
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "potentiometer",
+        "component_code": "cts-450s-long-500k-pair",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "control_cavity"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "potentiometer",
+        "component_code": "cts-450s-long-500k-pair",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "control_cavity"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "electronics",
+        "component_code": "oak-grigsby-blade-4-way-series",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "control_cavity"
+      },
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sd91-05m-inline6",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-strat-22-dots-sd91"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg381-05-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-3-plus-3-22-trapezoids-sg381"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg301-20-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sd91-05m-inline6",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-strat-22-dots-sd91"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg381-05-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-3-plus-3-22-trapezoids-sg381"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg301-20-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sd91-05m-inline6",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-strat-22-dots-sd91"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg381-05-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-3-plus-3-22-trapezoids-sg381"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg301-20-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "reason_code": "neck_tuner_fit"
+      },
+      {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "electronics",
+        "component_code": "oak-grigsby-blade-4-way-series",
+        "requires_category": "pickup",
+        "allowed_codes": [
+          "shr1n-sp901"
+        ],
+        "reason_code": "wiring"
+      },
+      {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "electronics",
+        "component_code": "oak-grigsby-blade-4-way-series",
+        "requires_category": "pickup",
+        "allowed_codes": [
+          "shr1n-stl1"
+        ],
+        "reason_code": "wiring"
+      }
+    ]
+  },
+  "valid_examples": [
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-sp901",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-3-plus-3-22-trapezoids-sg381",
+        "headstock": "gotoh-sg381-05-3-plus-3",
+        "frets": "warmoth-fretwire-6105-nickel-silver",
+        "pickup": "shr1n-sp901",
+        "electronics": "oak-grigsby-blade-4-way-series",
+        "potentiometer": "cts-450s-dpdt-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-meadowhawk-22-meadowhawk-sg301",
+        "headstock": "gotoh-sg301-20-3-plus-3",
+        "frets": "warmoth-fretwire-6150-nickel-silver",
+        "pickup": "lace-gold-sp901",
+        "electronics": "crl-blade-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-stl1",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-gtc101-chrome"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-3-plus-3-22-trapezoids-sg381",
+        "headstock": "gotoh-sg381-05-3-plus-3",
+        "frets": "warmoth-fretwire-6105-nickel-silver",
+        "pickup": "shr1n-stl1",
+        "electronics": "oak-grigsby-blade-4-way-series",
+        "potentiometer": "cts-450s-long-500k-pair",
+        "jack": "switchcraft-11-vintage-tele-cup",
+        "bridge": "gotoh-gtc101-chrome"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-meadowhawk-22-meadowhawk-sg301",
+        "headstock": "gotoh-sg301-20-3-plus-3",
+        "frets": "warmoth-fretwire-6150-nickel-silver",
+        "pickup": "lace-gold-stl1",
+        "electronics": "crl-blade-3-way",
+        "potentiometer": "cts-450s-dpdt-250k-pair",
+        "jack": "switchcraft-11-vintage-tele-cup",
+        "bridge": "gotoh-gtc101-chrome"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "sjm1-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-3-plus-3-22-trapezoids-sg381",
+        "headstock": "gotoh-sg381-05-3-plus-3",
+        "frets": "warmoth-fretwire-6105-nickel-silver",
+        "pickup": "lollar-regal-jm-set",
+        "electronics": "crl-blade-3-way",
+        "potentiometer": "cts-450s-dpdt-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-meadowhawk-22-meadowhawk-sg301",
+        "headstock": "gotoh-sg301-20-3-plus-3",
+        "frets": "warmoth-fretwire-6150-nickel-silver",
+        "pickup": "lollar-blademaster-jm-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      }
+    }
+  ],
+  "negative_examples": [
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-sp901",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-gtc101-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-gtc101-chrome",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-sp901",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-ge103b-t-ge101z-t-chrome",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-stl1",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-510ts-fe1-chrome-42",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-stl1",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-ge103b-t-ge101z-t-chrome",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "sjm1-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-gtc101-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-gtc101-chrome",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "sjm1-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "bridge",
+        "component_code": "gotoh-510ts-fe1-chrome-42",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "bridge_rout"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-sp901",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-vintage-tele-cup",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-vintage-tele-cup",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-sp901",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-oval-plate",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-stl1",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-gtc101-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-oval-plate",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "sjm1-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-electrosocket",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "sjm1-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-vintage-tele-cup",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "jack",
+        "component_code": "switchcraft-11-vintage-tele-cup",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "jack_mount"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-sp901",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-long-500k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "potentiometer",
+        "component_code": "cts-450s-long-500k-pair",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "control_cavity"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "sjm1-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-long-500k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "potentiometer",
+        "component_code": "cts-450s-long-500k-pair",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "control_cavity"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "sjm1-set",
+        "electronics": "oak-grigsby-blade-4-way-series",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "electronics",
+        "component_code": "oak-grigsby-blade-4-way-series",
+        "requires_category": null,
+        "allowed_codes": [],
+        "reason_code": "control_cavity"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-3-plus-3-22-trapezoids-sg381",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-sp901",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sd91-05m-inline6",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-strat-22-dots-sd91"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sg381-05-3-plus-3",
+        "frets": "warmoth-fretwire-6105-nickel-silver",
+        "pickup": "shr1n-sp901",
+        "electronics": "oak-grigsby-blade-4-way-series",
+        "potentiometer": "cts-450s-dpdt-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg381-05-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-3-plus-3-22-trapezoids-sg381"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sg301-20-3-plus-3",
+        "frets": "warmoth-fretwire-6150-nickel-silver",
+        "pickup": "lace-gold-sp901",
+        "electronics": "crl-blade-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg301-20-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-3-plus-3-22-trapezoids-sg381",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "ssl1-stl1",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-gtc101-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sd91-05m-inline6",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-strat-22-dots-sd91"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sg381-05-3-plus-3",
+        "frets": "warmoth-fretwire-6105-nickel-silver",
+        "pickup": "shr1n-stl1",
+        "electronics": "oak-grigsby-blade-4-way-series",
+        "potentiometer": "cts-450s-long-500k-pair",
+        "jack": "switchcraft-11-vintage-tele-cup",
+        "bridge": "gotoh-gtc101-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg381-05-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-3-plus-3-22-trapezoids-sg381"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sg301-20-3-plus-3",
+        "frets": "warmoth-fretwire-6150-nickel-silver",
+        "pickup": "lace-gold-stl1",
+        "electronics": "crl-blade-3-way",
+        "potentiometer": "cts-450s-dpdt-250k-pair",
+        "jack": "switchcraft-11-vintage-tele-cup",
+        "bridge": "gotoh-gtc101-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg301-20-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-3-plus-3-22-trapezoids-sg381",
+        "headstock": "gotoh-sd91-05m-inline6",
+        "frets": "warmoth-fretwire-6230-nickel-silver",
+        "pickup": "sjm1-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sd91-05m-inline6",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-strat-22-dots-sd91"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sg381-05-3-plus-3",
+        "frets": "warmoth-fretwire-6105-nickel-silver",
+        "pickup": "lollar-regal-jm-set",
+        "electronics": "crl-blade-3-way",
+        "potentiometer": "cts-450s-dpdt-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg381-05-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-3-plus-3-22-trapezoids-sg381"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+      "selections": {
+        "neck": "warmoth-strat-22-dots-sd91",
+        "headstock": "gotoh-sg301-20-3-plus-3",
+        "frets": "warmoth-fretwire-6150-nickel-silver",
+        "pickup": "lollar-blademaster-jm-set",
+        "electronics": "switchcraft-short-toggle-3-way",
+        "potentiometer": "cts-450s-short-250k-pair",
+        "jack": "switchcraft-11-oval-plate",
+        "bridge": "gotoh-ge103b-t-ge101z-t-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-jazzmaster-tom-assembly-v2",
+        "category": "headstock",
+        "component_code": "gotoh-sg301-20-3-plus-3",
+        "requires_category": "neck",
+        "allowed_codes": [
+          "warmoth-meadowhawk-22-meadowhawk-sg301"
+        ],
+        "reason_code": "neck_tuner_fit"
+      }
+    },
+    {
+      "body_code": "warmoth-strat-510ts-assembly-v2",
+      "selections": {
+        "neck": "warmoth-3-plus-3-22-trapezoids-sg381",
+        "headstock": "gotoh-sg381-05-3-plus-3",
+        "frets": "warmoth-fretwire-6105-nickel-silver",
+        "pickup": "ssl1-sp901",
+        "electronics": "oak-grigsby-blade-4-way-series",
+        "potentiometer": "cts-450s-dpdt-250k-pair",
+        "jack": "switchcraft-11-electrosocket",
+        "bridge": "gotoh-510ts-fe1-chrome-42"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-strat-510ts-assembly-v2",
+        "category": "electronics",
+        "component_code": "oak-grigsby-blade-4-way-series",
+        "requires_category": "pickup",
+        "allowed_codes": [
+          "shr1n-sp901"
+        ],
+        "reason_code": "wiring"
+      }
+    },
+    {
+      "body_code": "warmoth-tele-gtc101-assembly-v2",
+      "selections": {
+        "neck": "warmoth-3-plus-3-22-trapezoids-sg381",
+        "headstock": "gotoh-sg381-05-3-plus-3",
+        "frets": "warmoth-fretwire-6105-nickel-silver",
+        "pickup": "ssl1-stl1",
+        "electronics": "oak-grigsby-blade-4-way-series",
+        "potentiometer": "cts-450s-long-500k-pair",
+        "jack": "switchcraft-11-vintage-tele-cup",
+        "bridge": "gotoh-gtc101-chrome"
+      },
+      "expected_constraint": {
+        "body_code": "warmoth-tele-gtc101-assembly-v2",
+        "category": "electronics",
+        "component_code": "oak-grigsby-blade-4-way-series",
+        "requires_category": "pickup",
+        "allowed_codes": [
+          "shr1n-stl1"
+        ],
+        "reason_code": "wiring"
+      }
+    }
+  ]
+}
