@@ -1,0 +1,1 @@
+"""Versioned user application module."""
