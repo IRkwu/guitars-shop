@@ -1,0 +1,6 @@
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-block-end: 16px; }
+.chips button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; max-width: 100%; overflow-wrap: anywhere; border: 1px solid var(--edge-standard); border-radius: var(--radius-pill); padding: 8px 12px; color: var(--ink-primary); background: var(--bench-surface); font: inherit; }
+.chips svg { flex-shrink: 0; }
+@media (hover: hover) and (pointer: fine) {
+  .chips button:hover:not(:disabled) { background: var(--button-secondary-hover); }
+}

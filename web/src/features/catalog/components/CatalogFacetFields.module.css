@@ -1,0 +1,12 @@
+.form { display: grid; gap: 12px; min-inline-size: 0; }
+.group { margin: 0; padding: 12px 0; border: 0; border-block-end: 1px solid var(--edge-soft); min-inline-size: 0; }
+.group legend, .form summary { font-weight: 700; }
+.priceRow { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.priceRow label { display: grid; gap: 4px; font-size: var(--text-xs); }
+.priceRow input { inline-size: 100%; min-inline-size: 0; min-block-size: 44px; border: 1px solid var(--edge-emphasis); border-radius: var(--radius-control); background: var(--control-inset); color: var(--ink-primary); padding: 6px; }
+.option { display: flex; align-items: center; gap: 8px; min-block-size: 36px; overflow-wrap: anywhere; }
+.option input { flex-shrink: 0; accent-color: var(--amp-amber-strong); }
+.count { margin-inline-start: auto; color: var(--ink-secondary); font-size: var(--text-xs); }
+.form [role="alert"] { margin-block: 8px 0; color: var(--danger); font-size: var(--text-sm); }
+.reset { justify-self: start; min-block-size: 44px; border: 0; padding: 8px 0; color: var(--amp-amber-strong); background: transparent; font: inherit; text-decoration: underline; }
+@media (pointer: coarse) { .option { min-block-size: 44px; } .priceRow input { font-size: 16px; } }

@@ -1,0 +1,12 @@
+.toolbar { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 8px; margin-block-end: 16px; }
+.search { grid-column: 1 / -1; }
+.field { display: grid; gap: 4px; min-inline-size: 0; }
+.toolbar input, .toolbar select, .toolbar button { min-block-size: 44px; min-inline-size: 0; inline-size: 100%; border: 1px solid var(--edge-emphasis); border-radius: var(--radius-control); padding: 8px; font: inherit; color: var(--ink-primary); background: var(--control-inset); }
+.toolbar .trigger { align-self: end; background: var(--raised-surface); }
+.reset { grid-column: 1 / -1; justify-self: start; }
+.toolbar .reset { inline-size: auto; justify-self: start; background: transparent; border: 0; padding-inline: 0; color: var(--amp-amber-strong); text-decoration: underline; }
+@media (min-width: 640px) { .toolbar { grid-template-columns: minmax(0,1fr) minmax(140px,190px); } .search { grid-column: auto; } .trigger { display: none; } .reset { inline-size: auto; } }
+@media (pointer: coarse) { .toolbar input, .toolbar select { font-size: 16px; } }
+@media (hover: hover) and (pointer: fine) {
+  .toolbar .trigger:hover:not(:disabled) { background: var(--button-secondary-hover); }
+}

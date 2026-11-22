@@ -1,0 +1,317 @@
+.gallery {
+  display: grid;
+  min-inline-size: 0;
+  gap: var(--space-3);
+}
+
+.frame {
+  display: grid;
+  inline-size: 100%;
+  block-size: clamp(16rem, 38vw, 34rem);
+  min-inline-size: 0;
+  place-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: #fff;
+  touch-action: pan-y pinch-zoom;
+}
+
+.mainTrigger {
+  display: grid;
+  inline-size: 100%;
+  block-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 0;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  color: inherit;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.image {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 0;
+  object-fit: contain;
+}
+
+.frame :global(.product-image--fallback),
+.viewerFrame :global(.product-image--fallback) {
+  display: grid;
+  inline-size: 100%;
+  block-size: 100%;
+  place-items: center;
+  padding: var(--space-4);
+  color: var(--ink-secondary);
+}
+
+.photoCount {
+  justify-self: end;
+  color: var(--ink-secondary);
+  font-size: var(--text-sm);
+}
+
+.thumbnails {
+  display: flex;
+  min-inline-size: 0;
+  gap: var(--space-2);
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding-block-end: var(--space-1);
+}
+
+.thumbnail {
+  display: grid;
+  flex: 0 0 4.5rem;
+  inline-size: 4.5rem;
+  block-size: 4.5rem;
+  min-block-size: var(--control-min-block);
+  place-items: center;
+  padding: var(--space-1);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-control);
+  background: var(--raised-surface);
+  cursor: pointer;
+}
+
+.thumbnail[aria-pressed="true"] {
+  border-color: var(--success);
+  outline: 1px solid var(--success);
+  outline-offset: -2px;
+}
+
+.thumbnailVisual {
+  display: grid;
+  inline-size: 100%;
+  block-size: 100%;
+  min-block-size: 0;
+  place-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-control);
+}
+
+.thumbnailImage {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 0;
+  object-fit: contain;
+}
+
+.thumbnails :global(.product-image--fallback) {
+  display: grid;
+  inline-size: 100%;
+  block-size: 100%;
+  place-items: center;
+  color: var(--ink-secondary);
+}
+
+.viewer {
+  display: flex;
+  inline-size: min(54rem, calc(100vw - 2 * var(--space-4)));
+  max-inline-size: calc(100vw - 2 * var(--space-4));
+  max-block-size: calc(100vh - 2 * var(--space-4));
+  min-block-size: 0;
+  flex-direction: column;
+  gap: var(--space-3);
+  overflow: auto;
+  padding-block-start: max(var(--space-4), env(safe-area-inset-top));
+  padding-block-end: max(var(--space-4), env(safe-area-inset-bottom));
+  padding-inline-start: max(var(--space-4), env(safe-area-inset-left));
+  padding-inline-end: max(var(--space-4), env(safe-area-inset-right));
+  background-color: var(--raised-surface);
+}
+
+.viewerHeader {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.viewerHeader > div {
+  min-inline-size: 0;
+}
+
+.viewerHeader h2 {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-lg);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.viewerMedia {
+  --viewer-gutter: var(--space-2);
+  position: relative;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  block-size: min(58vh, 38rem);
+  min-block-size: 6rem;
+  min-inline-size: 0;
+  flex: 1 1 auto;
+  padding: var(--space-2) var(--viewer-gutter);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-card);
+  background: var(--bench-surface);
+}
+
+.viewerMedia[data-has-navigation="true"] {
+  --viewer-gutter: calc(var(--control-min-block) + var(--space-4));
+}
+
+.viewerFrame {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  inline-size: 100%;
+  max-inline-size: 40rem;
+  min-inline-size: 0;
+  min-block-size: 0;
+  justify-self: center;
+  place-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-control);
+  background: var(--raised-surface);
+  touch-action: pan-y pinch-zoom;
+}
+
+.viewerArrows {
+  position: absolute;
+  inset: 0 var(--space-2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+
+.viewerArrows button {
+  pointer-events: auto;
+}
+
+.viewerButton {
+  display: inline-grid;
+  flex: none;
+  min-inline-size: var(--control-min-block);
+  min-block-size: var(--control-min-block);
+  place-items: center;
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-control);
+  padding: var(--space-2);
+  color: var(--ink-primary);
+  background: var(--raised-surface);
+  font: inherit;
+  cursor: pointer;
+}
+
+.viewerButton[aria-disabled="true"] {
+  color: var(--ink-muted);
+  cursor: not-allowed;
+}
+
+.viewerClose {
+  background: var(--bench-surface);
+  font-size: var(--text-xl);
+  line-height: 1;
+}
+
+.viewerFooter {
+  display: grid;
+  flex: 0 0 auto;
+  min-inline-size: 0;
+  gap: var(--space-1);
+}
+
+.viewerDescription {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-1) var(--space-3);
+  color: var(--ink-secondary);
+  font-size: var(--text-sm);
+}
+
+.viewerCaption {
+  display: -webkit-box;
+  flex: 1 1 12ch;
+  min-inline-size: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.viewerCount {
+  margin-inline-start: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.viewerThumbnails {
+  padding: var(--space-2);
+  scroll-padding-inline: var(--space-2);
+  scroll-snap-type: x proximity;
+  border-radius: var(--radius-control);
+  background: var(--bench-surface);
+}
+
+.viewerThumbnails .thumbnail {
+  inline-size: clamp(3.25rem, 8vw, 4.5rem);
+  block-size: 3.5rem;
+  flex-basis: auto;
+  scroll-snap-align: start;
+}
+
+.viewerThumbnails .thumbnail[aria-pressed="true"] {
+  border-color: var(--amp-amber-strong);
+  outline-color: var(--amp-amber-strong);
+}
+
+.viewerButton:focus-visible,
+.viewerThumbnails .thumbnail:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .viewerButton:hover:not([aria-disabled="true"]) {
+    border-color: var(--edge-emphasis);
+    background: var(--button-secondary-hover);
+  }
+
+  .viewerThumbnails .thumbnail:hover {
+    border-color: var(--amp-amber-strong);
+  }
+}
+
+@media (max-width: 39.99rem) {
+  .viewer {
+    gap: var(--space-2);
+    padding-block-start: max(var(--space-2), env(safe-area-inset-top));
+    padding-block-end: max(var(--space-2), env(safe-area-inset-bottom));
+    padding-inline-start: max(var(--space-2), env(safe-area-inset-left));
+    padding-inline-end: max(var(--space-2), env(safe-area-inset-right));
+  }
+
+  .viewerMedia[data-has-navigation="true"] {
+    --viewer-gutter: calc(var(--control-min-block) + var(--space-2));
+  }
+
+  .viewerArrows {
+    inset-inline: var(--space-1);
+  }
+}
+
+@supports (height: 100dvh) {
+  .viewer {
+    max-block-size: calc(100dvh - 2 * var(--space-4));
+  }
+
+  .viewerMedia {
+    block-size: min(58dvh, 38rem);
+  }
+}

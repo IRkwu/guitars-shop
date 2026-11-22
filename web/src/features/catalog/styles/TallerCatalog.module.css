@@ -1,0 +1,23 @@
+.page { composes: page from "./TallerDensity.module.css"; padding-block: 20px 40px; }
+.grid { composes: grid from "./TallerDensity.module.css"; }
+.personalizationLink { display: inline-flex; align-items: center; justify-content: center; min-block-size: var(--control-min-block); border: 1px solid var(--amp-amber-strong); border-radius: var(--radius-control); padding-block: var(--space-3); padding-inline: var(--space-4); color: var(--raised-surface); background-color: var(--amp-amber-strong); font: inherit; font-weight: 700; text-decoration: none; }
+.personalizationLink:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.page :global(.catalog-page__heading) { margin-block-end: 16px; flex-wrap: wrap; }
+.page :global(.catalog-page__heading h1) { font: 400 clamp(1.5rem, 2.2vw, 2rem)/1.15 Georgia, serif; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 16px; }
+.filters, .results { min-inline-size: 0; }
+.filters { display: contents; }
+.filters :global(.catalog-filters) { grid-template-columns: minmax(0, 1fr); padding: 0; gap: var(--space-4); }
+.filters :global(.catalog-filters-summary) { align-items: start; }
+.grid :global(.catalog-skeleton__media) { inline-size: 100%; max-inline-size: 240px; aspect-ratio: 3 / 4; min-block-size: 0; margin-inline: auto; }
+.results :global(.catalog-pagination) { margin-block-start: 24px; }
+@media (min-width: 640px) {
+  .layout { grid-template-columns: clamp(136px, 13vw, 180px) minmax(0, 1fr); gap: clamp(16px, 1.5vw, 24px); }
+  .filters { display: block; }
+}
+@media (max-width: 39.99rem) {
+  .personalizationLink { align-self: flex-start; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .personalizationLink:hover { border-color: var(--button-primary-hover); background-color: var(--button-primary-hover); }
+}

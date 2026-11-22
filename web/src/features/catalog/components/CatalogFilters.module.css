@@ -1,0 +1,6 @@
+.overlay:global(.catalog-filters-overlay) { position: fixed; inset: 0; z-index: 80; display: flex; align-items: stretch; justify-content: flex-end; background-color: var(--overlay-scrim); }
+.backdropFocusGuard { display: contents; }
+.drawer:global(.catalog-filters-drawer) { position: relative; z-index: 1; width: min(22rem,100%); max-width: 100%; min-height: 100dvh; overflow-y: auto; padding-block: max(env(safe-area-inset-top),var(--space-4)) max(env(safe-area-inset-bottom),var(--space-4)); border: 0; border-inline-start: 1px solid var(--edge-standard); border-radius: 0; background-color: var(--raised-surface); }
+.close:global(.catalog-filters-drawer__close) { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+.body { display: grid; gap: 16px; padding: 16px; }
+.body > button { width: 100%; min-height: 44px; }
