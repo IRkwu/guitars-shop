@@ -1,0 +1,3 @@
+# Configuración local y resultados de pruebas
+test-results/
+*.local.config.js
