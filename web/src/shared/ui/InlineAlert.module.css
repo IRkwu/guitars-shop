@@ -1,0 +1,57 @@
+.alert {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-control);
+  color: var(--ink-primary);
+  background-color: var(--bench-surface);
+  line-height: var(--line-body);
+}
+
+.icon {
+  display: inline-grid;
+  min-block-size: 1.5rem;
+  min-inline-size: 1.5rem;
+  place-items: center;
+  border: 1px solid currentcolor;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 750;
+  line-height: 1;
+}
+
+.content {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.alertValidation,
+.alertRequest {
+  border-color: var(--danger);
+  color: var(--danger);
+  background-color: var(--raised-surface);
+}
+
+.alertDestructive {
+  border-color: var(--danger);
+  color: var(--danger);
+  background-color: var(--control-inset);
+}
+
+.alertSuccess {
+  border-color: var(--success);
+  color: var(--success);
+  background-color: var(--bench-surface);
+}
+
+.alertWarning {
+  border-color: var(--warning);
+  color: var(--warning);
+  background-color: var(--control-inset);
+}

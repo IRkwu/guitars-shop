@@ -1,0 +1,95 @@
+.taller-notification-host {
+  --toastify-color-light: var(--raised-surface);
+  --toastify-text-color-light: var(--ink-primary);
+  --toastify-font-family: var(--font-sans);
+  --toastify-icon-color-success: var(--success);
+  --toastify-icon-color-error: var(--danger);
+  --toastify-icon-color-warning: var(--warning);
+  --toastify-icon-color-info: var(--ink-secondary);
+}
+.taller-notification-host .Toastify__toast-container {
+  width: min(calc(var(--space-16) * 6), calc(100vw - var(--space-8)));
+  padding: 0;
+}
+.taller-notification-host .Toastify__toast-container--top-right {
+  top: calc(var(--space-4) + env(safe-area-inset-top));
+  right: calc(var(--space-4) + env(safe-area-inset-right));
+}
+.taller-notification-host .Toastify__toast {
+  width: fit-content;
+  max-width: 100%;
+  min-height: var(--control-min-block);
+  padding: var(--space-3);
+  margin: 0 0 var(--space-3);
+  gap: var(--space-2);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-card);
+  color: var(--ink-primary);
+  background: var(--raised-surface);
+  box-shadow: none;
+  font: inherit;
+  font-size: var(--text-sm);
+  line-height: var(--line-body);
+  overflow-wrap: anywhere;
+  align-items: center;
+}
+.taller-notification-host .Toastify__toast-icon {
+  flex: 0 0 var(--space-6);
+  width: var(--space-6);
+  margin: 0;
+}
+.taller-toast-close {
+  position: static;
+  flex: 0 0 var(--control-min-block);
+  align-self: flex-start;
+  min-width: var(--control-min-block);
+  min-height: var(--control-min-block);
+  padding: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--ink-secondary);
+  font: inherit;
+  font-size: var(--text-xl);
+  cursor: pointer;
+}
+.taller-notification-host :where(button, [tabindex]):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+.taller-notification-host[data-docked="true"] .Toastify__toast-container {
+  position: absolute;
+  inset: 0 0 auto;
+  transform: none;
+  width: 100%;
+}
+.taller-notification-host[data-docked="true"] .Toastify__toast {
+  pointer-events: auto;
+}
+.taller-notification-host[data-docked="true"] .Toastify__toast:last-child {
+  margin-bottom: var(--space-3);
+}
+.taller-toast-enter { animation: taller-toast-in var(--motion-fast) ease-out both; }
+.taller-toast-exit { animation: taller-toast-out var(--motion-fast) ease-out both; }
+@keyframes taller-toast-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes taller-toast-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes taller-toast-noop {}
+@media (max-width: 39.99rem) {
+  .taller-notification-host .Toastify__toast-container--top-right {
+    left: calc(var(--space-4) + env(safe-area-inset-left));
+    right: calc(var(--space-4) + env(safe-area-inset-right));
+    width: auto;
+    transform: none;
+    align-items: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .taller-toast-enter, .taller-toast-exit { animation: taller-toast-noop 0s; }
+  .taller-notification-host .Toastify--animate-icon { animation: none; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .taller-toast-close:hover { background: var(--control-inset); border-color: var(--edge-standard); }
+}
+@media (forced-colors: active) {
+  .taller-notification-host .Toastify__toast, .taller-toast-close { border-color: CanvasText; }
+}

@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+
+  --canvas: #f3efe7;
+  --bench-surface: #faf8f3;
+  --raised-surface: #ffffff;
+  --control-inset: #eee8de;
+
+  --ink-primary: #171512;
+  --ink-secondary: #4d473f;
+  --ink-tertiary: #71695f;
+  --ink-muted: #958c80;
+
+  --edge-soft: rgb(23 21 18 / 8%);
+  --edge-standard: rgb(23 21 18 / 14%);
+  --edge-emphasis: rgb(23 21 18 / 28%);
+  --focus-ring: #9a5a13;
+
+  --amp-amber: #a85f0d;
+  --amp-amber-strong: #814506;
+  --button-primary-hover: var(--amp-amber);
+  --button-secondary-hover: var(--control-inset);
+  --success: #35684a;
+  --warning: #8a5d12;
+  --danger: #9a3e2e;
+
+  --review-rating-surface: #e5f0ff;
+  --review-rating-ink: #20558b;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  --page-gutter-compact: var(--space-4);
+  --page-gutter-medium: var(--space-6);
+  --page-gutter-wide: var(--space-12);
+  --page-gutter: var(--page-gutter-compact);
+
+  --radius-control: 0.375rem;
+  --radius-card: 0.625rem;
+  --radius-dialog: 0.75rem;
+  --content-max: 90rem;
+  --text-max: 70ch;
+  --control-min-block: 2.75rem;
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-display: 1.875rem;
+  --line-body: 1.5;
+  --radius-pill: 999px;
+  --overlay-scrim: rgb(23 21 18 / 48%);
+  --edge-on-dark: rgb(243 239 231 / 26%);
+  --surface-hover: #f4f0e8;
+  --motion-fast: 150ms;
+  --motion-standard: 200ms;
+  --ease-out-cubic: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 40rem) {
+  :root { --page-gutter: var(--page-gutter-medium); }
+}
+
+@media (min-width: 64rem) {
+  :root { --page-gutter: var(--page-gutter-wide); }
+}

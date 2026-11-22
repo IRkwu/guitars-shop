@@ -1,0 +1,98 @@
+.footer {
+  background-color: var(--ink-primary);
+  padding-block: var(--space-8);
+  position: relative;
+  width: 100%;
+  border-top: 1px solid var(--edge-on-dark);
+}
+
+.footer-container {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-6);
+  padding-inline-start: max(env(safe-area-inset-left), clamp(var(--space-4), 4vw, var(--space-12)));
+  padding-inline-end: max(env(safe-area-inset-right), clamp(var(--space-4), 4vw, var(--space-12)));
+}
+
+.footer-about {
+  flex: 0 1 30%;
+  margin-bottom: var(--space-4);
+  text-align: left;
+}
+
+.footer-title {
+  color: var(--amp-amber);
+  font-weight: 700;
+}
+
+.footer-description {
+  color: var(--canvas);
+}
+
+.footer-links {
+  flex: 1 1 12.5rem;
+  margin-bottom: var(--space-4);
+  text-align: right;
+}
+
+.footer-subtitle {
+  font-weight: 700;
+  color: var(--canvas);
+}
+
+.footer-link-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-4) 0 0;
+}
+
+.footer-link-list li {
+  margin-bottom: 0;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--control-min-block);
+  padding-block: var(--space-2);
+  padding-inline: var(--space-1);
+  color: var(--canvas);
+  text-decoration: none;
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--edge-on-dark);
+  margin-top: var(--space-4);
+  margin-inline-start: max(env(safe-area-inset-left), clamp(var(--space-4), 4vw, var(--space-12)));
+  margin-inline-end: max(env(safe-area-inset-right), clamp(var(--space-4), 4vw, var(--space-12)));
+  padding-top: var(--space-4);
+  text-align: left;
+  font-size: var(--text-sm);
+  color: var(--ink-muted);
+}
+
+.footer-bottom-text {
+  margin-bottom: var(--space-2);
+}
+
+.footer-terms {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--control-min-block);
+  padding-block: var(--space-2);
+  padding-inline: var(--space-1);
+  color: var(--ink-muted);
+  text-decoration: none;
+}
+
+@media (max-width: 40rem) {
+  .footer-about,
+  .footer-links {
+    flex-basis: 100%;
+    text-align: left;
+  }
+}

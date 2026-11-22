@@ -1,0 +1,112 @@
+.user-tab-container {
+  position: relative;
+  display: inline-block;
+}
+
+.user-tab-container .user-tab-button {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-min-block);
+  min-width: var(--control-min-block);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.user-tab-container :where(.user-tab-button, .user-tab-item):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-control);
+}
+
+.user-tab-container .user-tab-button[aria-disabled='true'] {
+  cursor: default;
+}
+
+.user-tab-container .user-tab-text {
+  margin-right: var(--space-1);
+  color: var(--ink-secondary);
+}
+
+.user-tab-modal {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 13.75rem;
+  margin-top: var(--space-2);
+  background-color: var(--raised-surface);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-card);
+  padding-block: var(--space-2);
+  z-index: 999;
+}
+
+.user-tab-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: var(--control-min-block);
+  padding: var(--space-2) var(--space-4);
+  text-decoration: none;
+  color: var(--ink-primary);
+}
+
+.user-tab-status,
+.user-tab-error {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-xs);
+  text-align: right;
+}
+
+.user-tab-status {
+  color: var(--ink-tertiary);
+}
+
+.user-tab-error {
+  color: var(--danger);
+}
+
+.user-tab-container button.user-tab-item {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.user-tab-container button.user-tab-item:disabled {
+  cursor: not-allowed;
+}
+
+.user-tab-icon {
+  font-size: var(--text-lg);
+}
+
+.user-tab-container .logout {
+  color: var(--danger);
+  cursor: pointer;
+}
+
+.user-ico {
+  font-size: var(--text-lg);
+  color: var(--ink-secondary);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .user-tab-container .user-tab-text:hover {
+    color: var(--amp-amber-strong);
+  }
+
+  .user-tab-item:hover {
+    background-color: var(--control-inset);
+  }
+
+  .user-ico:hover {
+    color: var(--amp-amber-strong);
+  }
+}

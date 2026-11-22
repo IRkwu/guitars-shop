@@ -1,0 +1,266 @@
+.register-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.register-page__container {
+  width: min(100%, 56.25rem);
+  flex: 1;
+  margin: var(--space-8) auto;
+  padding: clamp(var(--space-4), 4vw, var(--space-6));
+  background: var(--raised-surface);
+  border: 1px solid var(--edge-standard);
+  border-radius: var(--radius-card);
+}
+
+.register-form__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-8);
+}
+
+.register-form__back-link {
+  color: var(--ink-secondary);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--control-min-block);
+  min-height: var(--control-min-block);
+  flex-shrink: 0;
+  border-radius: var(--radius-control);
+}
+
+
+.register-form__back-link:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.register-form__back-icon {
+  cursor: pointer;
+}
+
+.register-form__title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin: 0;
+}
+
+.register-form__body {
+  background-color: var(--bench-surface);
+  display: flex;
+  gap: var(--space-12);
+  flex-wrap: wrap;
+  padding: var(--space-4);
+}
+
+.register-form__body > .register-form__error {
+  flex: 1 1 100%;
+  margin: 0;
+}
+
+.register-form__status {
+  flex: 1 1 100%;
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: var(--text-sm);
+}
+
+.register-form__column {
+  flex: 1 1 23.75rem;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.register-form__group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--space-4);
+}
+
+.register-form__label {
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: var(--ink-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.register-form__input {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--edge-emphasis);
+  background: var(--control-inset);
+  color: var(--ink-primary);
+  min-height: var(--control-min-block);
+  border-radius: var(--radius-control);
+  font-size: var(--text-md);
+  transition: border-color var(--motion-fast) ease-out;
+}
+
+.register-form__input:focus-visible {
+  border-color: var(--focus-ring);
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.register-form__password-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--edge-emphasis);
+  background: var(--control-inset);
+  border-radius: var(--radius-control);
+  padding-inline: var(--space-3);
+  min-height: var(--control-min-block);
+  transition: border-color var(--motion-fast) ease-out;
+}
+
+.register-form__password-wrapper:focus-within {
+  border-color: var(--focus-ring);
+}
+
+.register-form__input[aria-invalid="true"],
+.register-form__password-wrapper:has(input[aria-invalid="true"]) {
+  border-color: var(--warning);
+}
+
+.register-form__password-input {
+  flex-grow: 1;
+  border: 0;
+  background-color: transparent;
+  color: var(--ink-primary);
+  font-size: var(--text-md);
+  padding-block: var(--space-2);
+  min-width: 0;
+  min-height: var(--control-min-block);
+}
+
+.register-form__password-wrapper:has(> .register-form__password-input:focus-visible) {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.register-form__password-wrapper:has(> .register-form__password-input:focus-visible) > .register-form__password-input {
+  outline: none;
+}
+
+.register-form__toggle-icon {
+  color: var(--amp-amber-strong);
+  user-select: none;
+  transition: color var(--motion-fast) ease-out;
+}
+
+.register-form__toggle-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--control-min-block);
+  min-height: var(--control-min-block);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+
+.register-form__toggle-button:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-control);
+}
+
+.register-form__footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.register-form__submit-button {
+  background-color: var(--amp-amber-strong);
+  border: 1px solid var(--amp-amber-strong);
+  border-radius: var(--radius-control);
+  padding: var(--space-3);
+  color: var(--raised-surface);
+  font-weight: 700;
+  font-size: var(--text-md);
+  cursor: pointer;
+  width: min(100%, 13.75rem);
+  min-height: var(--control-min-block);
+  transition:
+    background-color var(--motion-fast) ease-out,
+    border-color var(--motion-fast) ease-out,
+    color var(--motion-fast) ease-out;
+}
+
+.register-form__submit-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+}
+
+.register-form__row {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.register-form__group--inline {
+  flex: 1 1 10rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form__phone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.register-form__phone-prefix {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: var(--space-3);
+  display: flex;
+  align-items: center;
+  color: var(--ink-secondary);
+  font-size: var(--text-md);
+  pointer-events: none;
+}
+
+.register-form__phone-input {
+  min-width: 0;
+  padding-inline-start: calc(var(--space-3) + 5ch + var(--space-2));
+}
+
+@media (max-width: 48rem) {
+  .register-form__body {
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  .register-form__column {
+    flex-basis: 100%;
+  }
+
+  .register-form__footer {
+    margin-top: var(--space-6);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .register-form__back-link:hover {
+    color: var(--amp-amber-strong);
+  }
+
+  .register-form__toggle-button:hover {
+    color: var(--ink-primary);
+  }
+
+  .register-form__submit-button:hover:not(:disabled) {
+    background-color: var(--button-primary-hover);
+    border-color: var(--button-primary-hover);
+  }
+}

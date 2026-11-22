@@ -1,0 +1,9 @@
+.label {
+  margin: 0;
+  color: var(--amp-amber-strong);
+  font-size: var(--text-xs);
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
